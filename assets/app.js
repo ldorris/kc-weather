@@ -211,6 +211,8 @@ function renderDay(){
     ? 'forecastscores.com weights unavailable this build — showing every source. Super Blend and NWS are still the reference rows.'
     : leadTxt+(showAll?' Showing every source.':'');
   $('#dlexplain').textContent=P.explain||'';
+  const cn=(P.cloudy||{})[day], cb=$('#dlcloud');
+  if(cb){ if(cn){ cb.style.display='block'; cb.innerHTML='<b>☁ CLOUDY NIGHT</b>Lows likely run warmer than guidance by ~'+cn.delta.toFixed(1)+'°F vs a typical night — keep this day’s low on the warm side.<span class="s">NWS overnight sky cover '+Math.round(cn.nws)+'%'+(cn.model!=null?' · model consensus '+Math.round(cn.model*100)+'%'+(cn.agree?' (agree)':' (softer)'):'')+' · night PoP '+Math.round(cn.pop)+'% · flag only, Super Blend not adjusted</span>'; } else { cb.style.display='none'; cb.innerHTML=''; } }
   const tb=$('#mt tbody'); tb.innerHTML='';
   const C=consensus(day);
   const cr=document.createElement('tr'); cr.className='dlcons';
@@ -232,7 +234,7 @@ function renderDay(){
     const miss=!r.vals[day]?' dlmiss':'';
     tr.innerHTML='<td>'+r.html+maeS+'</td>'
       +'<td class="dlhi'+miss+'">'+fmt.hi(v.hi)+'</td>'
-      +'<td class="'+miss+'">'+fmt.lo(v.lo)+'</td>'
+      +'<td class="'+miss+'">'+fmt.lo(v.lo)+((cn&&(r.name===P.blend||r.name===(P.ref||[])[1]))?'<span class="cnlo" title="CLOUDY NIGHT: keep the low on the warm side">☁ warm</span>':'')+'</td>'
       +'<td class="'+miss+'">'+precipCell+'</td>'
       +'<td class="'+miss+'">'+fmt.gust(v.gust)+'</td>'
       +'<td class="'+miss+'">'+fmt.snow(v.snow)+'</td>'

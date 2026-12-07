@@ -324,3 +324,12 @@ document.querySelectorAll('#mt th').forEach((th,i)=>th.onclick=()=>{const tb=doc
 rows.sort((a,b)=>{let x=a.cells[i].dataset.sort||a.cells[i].innerText,y=b.cells[i].dataset.sort||b.cells[i].innerText;const nx=parseFloat(x),ny=parseFloat(y);const r=(!isNaN(nx)&&!isNaN(ny))?nx-ny:x.localeCompare(y);return dir==='a'?r:-r});rows.forEach(r=>tb.appendChild(r))});
 applyView();
 })();
+
+(function(){const P=window.DAILYCMP; if(!P) return; const A=P.ampm||{};
+function paint(){const b=document.getElementById('dlampm'); if(!b) return; const on=document.querySelector('.dchip[aria-pressed="true"]'); const d=on?on.dataset.day:null; const r=d?A[d]:null;
+ if(!r){b.style.display='none'; b.innerHTML=''; return}
+ let h=''; if(r.late_low) h+='<div class="amrow aml">⏬ '+r.late_txt+'<span class="s">The low shown is the MORNING low (midnight–9 AM); '+r.late_sub+'.</span></div>';
+ if(r.off_high) h+='<div class="amrow amh">'+(r.kind==='early'?'⏫ ':'🌙 ')+r.off_txt+'<span class="s">High outside the usual noon–6 PM window: '+r.off_sub+'.</span></div>';
+ b.innerHTML=h; b.style.display='block'}
+document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('.dchip,.mchip,#dlheatbox')) setTimeout(paint,0)}); document.addEventListener('DOMContentLoaded',paint); setTimeout(paint,0); setTimeout(paint,400);
+})();

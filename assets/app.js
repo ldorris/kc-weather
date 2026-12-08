@@ -57,7 +57,8 @@ if(key==='temp')(window.DAILYX||[]).forEach(X=>{const G='#39FF14',th=T.tmax===X.
 const data=X.pts.map(p=>({x:tms(p.t),y:p.y,k:p.k})).filter(p=>p.x>=xmin&&p.x<=xmax);if(!data.length)return;
 ds.push({xkey:X.key,label:X.label+(th||tl?' ★ top performer ('+[th?'highs':'',tl?'lows':''].filter(Boolean).join(', ')+')':''),daily:1,place:'placed at median model timing',data,borderColor:th?G:X.color,backgroundColor:th?G:X.color,borderDash:[7,5],borderWidth:(th?3.5:2.5)*(big?1.3:1),
 pointStyle:'triangle',pointRotation:c=>c.raw&&c.raw.k==='low'?180:0,pointRadius:big?8:6,pointHoverRadius:big?10:8,pointBackgroundColor:c=>c.raw?pc(c.raw):X.color,pointBorderColor:X.color,pointBorderWidth:1.5,order:th?-1:0,spanGaps:true})});
-if(key==='precip')(window.DAILYP||[]).forEach(X=>{const G='#39FF14',top=T.pcpn===X.key,col=top?G:X.color;
+if(key==='temp')(window.HOURLYX||[]).forEach(X=>{const data=X.pts.map(p=>({x:tms(p.t),y:p.y})).filter(p=>p.x>=xmin&&p.x<=xmax);if(!data.length)return;const th=T.tmax===X.key,tl=T.tmin===X.key,top=th||tl,col=top?'#39FF14':X.color;ds.push({xkey:X.key,label:X.label+(top?' ★ top performer ('+[th?'highs':'',tl?'lows':''].filter(Boolean).join(', ')+')':''),data,borderColor:col,backgroundColor:col,pointRadius:0,pointHoverRadius:big?6:4,borderWidth:(top?3.5:2.2)*(big?1.3:1),order:top?-1:0,spanGaps:false})});
+const G='#39FF14',top=T.pcpn===X.key,col=top?G:X.color;
 const data=X.pts.map(p=>({x:tms(p.t),y:p.y,k:p.k})).filter(p=>p.x>=xmin&&p.x<=xmax);if(!data.length)return;
 ds.push({xkey:X.key,label:X.label+(top?' ★ top performer':''),daily:1,place:'calendar-day total, shown at 11 PM CT',unit:' in',data,borderColor:col,backgroundColor:col,borderDash:[7,5],borderWidth:(top?3.5:2.5)*(big?1.3:1),
 pointStyle:'rectRot',pointRadius:big?8:6,pointHoverRadius:big?10:8,pointBackgroundColor:col,pointBorderColor:X.color,pointBorderWidth:1.5,order:top?-1:0,spanGaps:true})});
@@ -186,7 +187,7 @@ function noteOf(rec){
   return n;
 }
 function consensus(d){
-  const models=P.rows.filter(r=>!(P.ref||[]).includes(r.name));
+  const models=P.rows.filter(r=>!(P.ref||[]).includes(r.name) && !(P.cons_excl||[]).includes(r.name));
   function spread(k){
     const xs=models.map(r=>num((r.vals[d]||{})[k])).filter(v=>v!=null);
     if(!xs.length) return {n:0};

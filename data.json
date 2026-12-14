@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:31:04.997776-06:00",
+ "generated": "2026-12-14T15:34:41.995445-06:00",
  "status": [
   {
    "source": "HRRR direct",
@@ -32,14 +32,39 @@
    "detail": "'coordinates'"
   },
   {
-   "source": "NWS gridpoint KCI (First Warn fields)",
+   "source": "NWS official daily Kansas City (KCI)",
+   "ok": true,
+   "detail": "EAX/39,60 \u00b7 9 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint Kansas City (KCI)",
    "ok": true,
    "detail": "EAX/39,60"
+  },
+  {
+   "source": "NWS EAX AFD",
+   "ok": true,
+   "detail": "2026-12-14T19:00:00+00:00"
   },
   {
    "source": "NBM direct",
    "ok": true,
    "detail": "run 2026-12-14 18 UTC (newest complete on AWS; reused, 0 downloads)"
+  },
+  {
+   "source": "NWS gridpoint KCI (First Warn fields)",
+   "ok": true,
+   "detail": "EAX/39,60"
+  },
+  {
+   "source": "NWS official daily St. Joseph",
+   "ok": true,
+   "detail": "EAX/34,81 \u00b7 9 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint St. Joseph",
+   "ok": true,
+   "detail": "EAX/34,81"
   },
   {
    "source": "SPC Day 4 outlook (15%/30% areas)",
@@ -57,66 +82,6 @@
    "detail": "no area over KC"
   },
   {
-   "source": "GEM direct",
-   "ok": true,
-   "detail": "run 2026-12-14 12 UTC (newest complete on AWS; reused, 0 downloads)"
-  },
-  {
-   "source": "SPC Day 7 outlook (15%/30% areas)",
-   "ok": true,
-   "detail": "no area over KC"
-  },
-  {
-   "source": "SPC Day 8 outlook (15%/30% areas)",
-   "ok": true,
-   "detail": "no area over KC"
-  },
-  {
-   "source": "ICON direct",
-   "ok": false,
-   "detail": "no complete ICON 00/12Z run on opendata.dwd.de (newest 2026-12-14 12Z) \u2014 trying Open-Meteo / last good"
-  },
-  {
-   "source": "ECMWF AIFS direct",
-   "ok": true,
-   "detail": "run 2026-12-14 12 UTC (ECMWF open data; reused, 0 downloads)"
-  },
-  {
-   "source": "ECMWF IFS direct",
-   "ok": true,
-   "detail": "run 2026-12-14 12 UTC (ECMWF open data; reused, 0 downloads)"
-  },
-  {
-   "source": "Open-Meteo ICON",
-   "ok": true,
-   "detail": "run 2026-12-14 06 UTC via icon_seamless"
-  },
-  {
-   "source": "NWS official daily Kansas City (KCI)",
-   "ok": true,
-   "detail": "EAX/39,60 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint Kansas City (KCI)",
-   "ok": true,
-   "detail": "EAX/39,60"
-  },
-  {
-   "source": "GFS MOS (MAV) (IEM MOS API)",
-   "ok": true,
-   "detail": "run 2026-12-14 12 UTC; 21 rows to Thu 12/17 6 AM CT; 3 days max/min"
-  },
-  {
-   "source": "NWS official daily St. Joseph",
-   "ok": true,
-   "detail": "EAX/34,81 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint St. Joseph",
-   "ok": true,
-   "detail": "EAX/34,81"
-  },
-  {
    "source": "NWS official daily Lawrence",
    "ok": true,
    "detail": "TOP/97,45 \u00b7 9 days max/min/QPF"
@@ -127,14 +92,14 @@
    "detail": "TOP/97,45"
   },
   {
-   "source": "NWS EAX AFD",
+   "source": "SPC Day 7 outlook (15%/30% areas)",
    "ok": true,
-   "detail": "2026-12-14T19:00:00+00:00"
+   "detail": "no area over KC"
   },
   {
-   "source": "GFS MOS ext (MEX) (IEM MOS API)",
+   "source": "GEM direct",
    "ok": true,
-   "detail": "run 2026-12-14 12 UTC; 15 rows to Tue 12/22 6 AM CT; 8 days max/min"
+   "detail": "run 2026-12-14 12 UTC (newest complete on AWS; reused, 0 downloads)"
   },
   {
    "source": "NWS KMCI observations (yesterday, First Warn day 1)",
@@ -142,9 +107,9 @@
    "detail": "22 obs; high 44\u00b0F"
   },
   {
-   "source": "LAMP (IEM MOS API)",
+   "source": "SPC Day 8 outlook (15%/30% areas)",
    "ok": true,
-   "detail": "run 2026-12-14 20 UTC; 38 rows to Wed 12/16 4 AM CT; 1 days max/min"
+   "detail": "no area over KC"
   },
   {
    "source": "NWS official daily Chillicothe",
@@ -157,19 +122,9 @@
    "detail": "EAX/79,82"
   },
   {
-   "source": "NBM station (NBS) (IEM MOS API)",
-   "ok": true,
-   "detail": "run 2026-12-14 18 UTC; 23 rows to Thu 12/17 12 PM CT; 3 days max/min"
-  },
-  {
-   "source": "NBM station ext (NBE) (IEM MOS API)",
-   "ok": true,
-   "detail": "run 2026-12-14 12 UTC; 21 rows to Fri 12/25 6 AM CT; 11 days max/min"
-  },
-  {
-   "source": "NAM MOS (MET)",
-   "ok": true,
-   "detail": "not fetched: retired by NWS with the NAM on 2026-11-03 12Z (Service Change Notice 26-47); last IEM run 2026-11-03 00Z"
+   "source": "ICON direct",
+   "ok": false,
+   "detail": "no complete ICON 00/12Z run on opendata.dwd.de (newest 2026-12-14 12Z) \u2014 trying Open-Meteo / last good"
   },
   {
    "source": "NWS official daily Sedalia",
@@ -180,6 +135,11 @@
    "source": "NWS gridpoint Sedalia",
    "ok": true,
    "detail": "EAX/91,33"
+  },
+  {
+   "source": "GFS MOS (MAV) (IEM MOS API)",
+   "ok": true,
+   "detail": "run 2026-12-14 12 UTC; 21 rows to Thu 12/17 6 AM CT; 3 days max/min"
   },
   {
    "source": "NWS official daily Clinton",
@@ -212,6 +172,21 @@
    "detail": "EAX/35,41"
   },
   {
+   "source": "Open-Meteo ICON",
+   "ok": true,
+   "detail": "run 2026-12-14 06 UTC via icon_seamless"
+  },
+  {
+   "source": "ECMWF IFS direct",
+   "ok": true,
+   "detail": "run 2026-12-14 12 UTC (ECMWF open data; reused, 0 downloads)"
+  },
+  {
+   "source": "ECMWF AIFS direct",
+   "ok": true,
+   "detail": "run 2026-12-14 12 UTC (ECMWF open data; reused, 0 downloads)"
+  },
+  {
    "source": "NWS official daily Lee's Summit",
    "ok": true,
    "detail": "EAX/51,42 \u00b7 9 days max/min/QPF"
@@ -242,9 +217,34 @@
    "detail": "2026-12-14T20:53:00+00:00"
   },
   {
+   "source": "GFS MOS ext (MEX) (IEM MOS API)",
+   "ok": true,
+   "detail": "run 2026-12-14 12 UTC; 15 rows to Tue 12/22 6 AM CT; 8 days max/min"
+  },
+  {
+   "source": "LAMP (IEM MOS API)",
+   "ok": true,
+   "detail": "run 2026-12-14 20 UTC; 38 rows to Wed 12/16 4 AM CT; 1 days max/min"
+  },
+  {
+   "source": "NBM station (NBS) (IEM MOS API)",
+   "ok": true,
+   "detail": "run 2026-12-14 18 UTC; 23 rows to Thu 12/17 12 PM CT; 3 days max/min"
+  },
+  {
+   "source": "NBM station ext (NBE) (IEM MOS API)",
+   "ok": true,
+   "detail": "run 2026-12-14 12 UTC; 21 rows to Fri 12/25 6 AM CT; 11 days max/min"
+  },
+  {
+   "source": "NAM MOS (MET)",
+   "ok": true,
+   "detail": "not fetched: retired by NWS with the NAM on 2026-11-03 12Z (Service Change Notice 26-47); last IEM run 2026-11-03 00Z"
+  },
+  {
    "source": "RRFS (NOMADS)",
    "ok": true,
-   "detail": "run 2026-12-14 18 UTC (v1.0, to f084; newest synoptic upstream 2026-12-14 18 UTC); 85 steps, 1136 MB, 172 hits, 89 s"
+   "detail": "run 2026-12-14 18 UTC (v1.0, to f084; newest synoptic upstream 2026-12-14 18 UTC); 85 steps, 1136 MB, 172 hits, 74 s"
   },
   {
    "source": "KMCI morning-low obs (IEM)",
@@ -367,7 +367,7 @@
    "label": "RRFS",
    "run": "2026-12-14 18 UTC",
    "error": null,
-   "src": "NOMADS RRFS v1.0 3 km CONUS GRIB2 (nearest grid pt 0.45 km from KCI; 85 hourly steps, 1136 MB byte-ranges, 172 requests, 89 s)",
+   "src": "NOMADS RRFS v1.0 3 km CONUS GRIB2 (nearest grid pt 0.45 km from KCI; 85 hourly steps, 1136 MB byte-ranges, 172 requests, 74 s)",
    "upstream": "2026-12-14 18 UTC"
   }
  ],
@@ -5846,7 +5846,7 @@
  "spacexai": {
   "label": "SpaceXAI",
   "issued": "2026-12-13T16:31-06:00",
-  "age_h": 23.0,
+  "age_h": 23.1,
   "stale": false,
   "days": {
    "2026-12-14": {
@@ -5989,7 +5989,6 @@
   "super_blend": {
    "in_blend": {
     "hi": [
-     "2026-12-14",
      "2026-12-15",
      "2026-12-16",
      "2026-12-17",
@@ -5998,7 +5997,6 @@
      "2026-12-20"
     ],
     "lo": [
-     "2026-12-14",
      "2026-12-15",
      "2026-12-16",
      "2026-12-17",
@@ -6007,7 +6005,6 @@
      "2026-12-20"
     ],
     "pop": [
-     "2026-12-14",
      "2026-12-15",
      "2026-12-16",
      "2026-12-17",
@@ -6018,7 +6015,6 @@
    },
    "weight_share": {
     "hi": {
-     "2026-12-14": 0.4079,
      "2026-12-15": 0.1616,
      "2026-12-16": 0.138,
      "2026-12-17": 0.1334,
@@ -6027,7 +6023,6 @@
      "2026-12-20": 0.1334
     },
     "lo": {
-     "2026-12-14": 0.5842,
      "2026-12-15": 0.1719,
      "2026-12-16": 0.1921,
      "2026-12-17": 0.1731,
@@ -6036,7 +6031,6 @@
      "2026-12-20": 0.1894
     },
     "pop": {
-     "2026-12-14": 0.3333,
      "2026-12-15": 0.3333,
      "2026-12-16": 0.3333,
      "2026-12-17": 0.3333,
@@ -6049,11 +6043,11 @@
     "2026-12-14": {
      "hi": [
       43.4,
-      43.64
+      43.4
      ],
      "lo": [
       29.1,
-      27.93
+      29.1
      ],
      "pop": [
       0,

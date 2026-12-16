@@ -1,8 +1,13 @@
 {
- "generated": "2026-12-16T07:14:51.581477-06:00",
+ "generated": "2026-12-16T07:19:29.561382-06:00",
  "status": [
   {
    "source": "HRRR direct",
+   "ok": true,
+   "detail": "run 2026-12-16 06 UTC (newest complete on AWS; reused, 0 downloads)"
+  },
+  {
+   "source": "GFS direct",
    "ok": true,
    "detail": "run 2026-12-16 06 UTC (newest complete on AWS; reused, 0 downloads)"
   },
@@ -27,19 +32,9 @@
    "detail": "'coordinates'"
   },
   {
-   "source": "GEM direct",
+   "source": "NBM direct",
    "ok": true,
-   "detail": "run 2026-12-16 00 UTC (newest complete on AWS; reused, 0 downloads)"
-  },
-  {
-   "source": "ICON direct",
-   "ok": false,
-   "detail": "no complete ICON 00/12Z run on opendata.dwd.de (newest 2026-12-16 12Z) \u2014 trying Open-Meteo / last good"
-  },
-  {
-   "source": "Open-Meteo ICON",
-   "ok": true,
-   "detail": "run 2026-12-16 06 UTC via icon_seamless"
+   "detail": "run 2026-12-16 12 UTC (newest complete on AWS; reused, 0 downloads)"
   },
   {
    "source": "SPC Day 4 outlook (15%/30% areas)",
@@ -57,26 +52,6 @@
    "detail": "no area over KC"
   },
   {
-   "source": "NWS official daily Kansas City (KCI)",
-   "ok": true,
-   "detail": "EAX/39,60 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint Kansas City (KCI)",
-   "ok": true,
-   "detail": "EAX/39,60"
-  },
-  {
-   "source": "NWS EAX AFD",
-   "ok": true,
-   "detail": "2026-12-16T11:18:00+00:00"
-  },
-  {
-   "source": "NWS gridpoint KCI (First Warn fields)",
-   "ok": true,
-   "detail": "EAX/39,60"
-  },
-  {
    "source": "SPC Day 7 outlook (15%/30% areas)",
    "ok": true,
    "detail": "no area over KC"
@@ -87,34 +62,34 @@
    "detail": "no area over KC"
   },
   {
-   "source": "NWS official daily St. Joseph",
+   "source": "GEM direct",
    "ok": true,
-   "detail": "EAX/34,81 \u00b7 9 days max/min/QPF"
+   "detail": "run 2026-12-16 00 UTC (newest complete on AWS; reused, 0 downloads)"
   },
   {
-   "source": "NWS gridpoint St. Joseph",
-   "ok": true,
-   "detail": "EAX/34,81"
+   "source": "ICON direct",
+   "ok": false,
+   "detail": "no complete ICON 00/12Z run on opendata.dwd.de (newest 2026-12-16 12Z) \u2014 trying Open-Meteo / last good"
   },
   {
-   "source": "ECMWF IFS direct",
+   "source": "NWS official daily Kansas City (KCI)",
    "ok": true,
-   "detail": "run 2026-12-16 00 UTC (ECMWF open data; reused, 0 downloads)"
+   "detail": "EAX/39,60 \u00b7 9 days max/min/QPF"
   },
   {
-   "source": "NWS KMCI observations (yesterday, First Warn day 1)",
+   "source": "NWS gridpoint Kansas City (KCI)",
    "ok": true,
-   "detail": "22 obs; high 37\u00b0F"
+   "detail": "EAX/39,60"
   },
   {
-   "source": "NWS official daily Lawrence",
+   "source": "ECMWF AIFS direct",
    "ok": true,
-   "detail": "TOP/97,45 \u00b7 9 days max/min/QPF"
+   "detail": "run 2026-12-16 06 UTC (ECMWF open data; reused, 0 downloads)"
   },
   {
-   "source": "NWS gridpoint Lawrence",
+   "source": "NWS gridpoint KCI (First Warn fields)",
    "ok": true,
-   "detail": "TOP/97,45"
+   "detail": "EAX/39,60"
   },
   {
    "source": "GFS MOS (MAV) (IEM MOS API)",
@@ -122,9 +97,19 @@
    "detail": "run 2026-12-16 06 UTC; 21 rows to Sat 12/19 12 AM CT; 3 days max/min"
   },
   {
+   "source": "Open-Meteo ICON",
+   "ok": true,
+   "detail": "run 2026-12-16 06 UTC via icon_seamless"
+  },
+  {
    "source": "GFS MOS ext (MEX) (IEM MOS API)",
    "ok": true,
    "detail": "run 2026-12-16 00 UTC; 15 rows to Wed 12/23 6 PM CT; 8 days max/min"
+  },
+  {
+   "source": "ECMWF IFS direct",
+   "ok": true,
+   "detail": "run 2026-12-16 00 UTC (ECMWF open data; reused, 0 downloads)"
   },
   {
    "source": "LAMP (IEM MOS API)",
@@ -145,6 +130,36 @@
    "source": "NAM MOS (MET)",
    "ok": true,
    "detail": "not fetched: retired by NWS with the NAM on 2026-11-03 12Z (Service Change Notice 26-47); last IEM run 2026-11-03 00Z"
+  },
+  {
+   "source": "NWS EAX AFD",
+   "ok": true,
+   "detail": "2026-12-16T11:18:00+00:00"
+  },
+  {
+   "source": "NWS KMCI observations (yesterday, First Warn day 1)",
+   "ok": true,
+   "detail": "22 obs; high 37\u00b0F"
+  },
+  {
+   "source": "NWS official daily St. Joseph",
+   "ok": true,
+   "detail": "EAX/34,81 \u00b7 9 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint St. Joseph",
+   "ok": true,
+   "detail": "EAX/34,81"
+  },
+  {
+   "source": "NWS official daily Lawrence",
+   "ok": true,
+   "detail": "TOP/97,45 \u00b7 9 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint Lawrence",
+   "ok": true,
+   "detail": "TOP/97,45"
   },
   {
    "source": "NWS official daily Chillicothe",
@@ -177,16 +192,6 @@
    "detail": "EAX/72,18"
   },
   {
-   "source": "GFS direct",
-   "ok": true,
-   "detail": "run 2026-12-16 06 UTC (newest dir 2026-12-16 12 UTC still arriving); 146 steps, 896 MB, 15 s"
-  },
-  {
-   "source": "NBM direct",
-   "ok": true,
-   "detail": "run 2026-12-16 12 UTC; 95 steps, 1079 MB, 16 s"
-  },
-  {
    "source": "NWS official daily Butler",
    "ok": true,
    "detail": "EAX/53,13 \u00b7 9 days max/min/QPF"
@@ -195,11 +200,6 @@
    "source": "NWS gridpoint Butler",
    "ok": true,
    "detail": "EAX/53,13"
-  },
-  {
-   "source": "ECMWF AIFS direct",
-   "ok": true,
-   "detail": "run 2026-12-16 06 UTC (ECMWF open data); 34 steps, 95 MB"
   },
   {
    "source": "NWS official daily Olathe",
@@ -244,7 +244,7 @@
   {
    "source": "RRFS (NOMADS)",
    "ok": true,
-   "detail": "run 2026-12-16 06 UTC (v1.0, to f084; newest synoptic upstream 2026-12-16 12 UTC); 85 steps, 1081 MB, 173 hits, 97 s"
+   "detail": "run 2026-12-16 06 UTC (v1.0, to f084; newest synoptic upstream 2026-12-16 12 UTC); 85 steps, 1081 MB, 173 hits, 94 s"
   },
   {
    "source": "KMCI morning-low obs (IEM)",
@@ -311,7 +311,7 @@
    "label": "ECMWF AIFS",
    "run": "2026-12-16 06 UTC",
    "error": null,
-   "src": "ECMWF open data direct GRIB2 (34 steps, 95 MB, 18 s)",
+   "src": "ECMWF open data direct GRIB2 (34 steps, 95 MB, 18 s) \u2014 unchanged run reused (0 downloads)",
    "upstream": "2026-12-16 06 UTC"
   },
   {
@@ -319,7 +319,7 @@
    "label": "GFS",
    "run": "2026-12-16 06 UTC",
    "error": null,
-   "src": "NOAA GFS 0.25\u00b0 (AWS noaa-gfs-bdp-pds) direct GRIB2 (146 steps, 896 MB, 15 s)",
+   "src": "NOAA GFS 0.25\u00b0 (AWS noaa-gfs-bdp-pds) direct GRIB2 (146 steps, 896 MB, 15 s) \u2014 unchanged run reused (0 downloads)",
    "upstream": "2026-12-16 12 UTC"
   },
   {
@@ -351,7 +351,7 @@
    "label": "NBM",
    "run": "2026-12-16 12 UTC",
    "error": null,
-   "src": "NOAA NBM v4 CONUS 2.5 km (AWS noaa-nbm-grib2-pds) direct GRIB2 (95 steps, 1079 MB, 16 s)",
+   "src": "NOAA NBM v4 CONUS 2.5 km (AWS noaa-nbm-grib2-pds) direct GRIB2 (95 steps, 1079 MB, 16 s) \u2014 unchanged run reused (0 downloads)",
    "upstream": "2026-12-16 12 UTC"
   },
   {
@@ -367,7 +367,7 @@
    "label": "RRFS",
    "run": "2026-12-16 06 UTC",
    "error": null,
-   "src": "NOMADS RRFS v1.0 3 km CONUS GRIB2 (nearest grid pt 0.45 km from KCI; 85 hourly steps, 1081 MB byte-ranges, 173 requests, 97 s)",
+   "src": "NOMADS RRFS v1.0 3 km CONUS GRIB2 (nearest grid pt 0.45 km from KCI; 85 hourly steps, 1081 MB byte-ranges, 173 requests, 94 s)",
    "upstream": "2026-12-16 12 UTC"
   }
  ],
@@ -5144,7 +5144,7 @@
      "short": "Partly Sunny",
      "wind": "5 to 8 mph SE",
      "pop": 13,
-     "start": "2026-12-16T06:00:00-06:00",
+     "start": "2026-12-16T07:00:00-06:00",
      "end": "2026-12-16T18:00:00-06:00",
      "day": true
     },
@@ -5286,7 +5286,7 @@
      "short": "Partly Sunny then Slight Chance Light Rain",
      "wind": "3 to 8 mph SE",
      "pop": 19,
-     "start": "2026-12-16T07:00:00-06:00",
+     "start": "2026-12-16T06:00:00-06:00",
      "end": "2026-12-16T18:00:00-06:00",
      "day": true
     },

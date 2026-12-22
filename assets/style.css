@@ -301,3 +301,100 @@ html[data-theme=cyberpunk] .themesel-in{font-family:var(--font-body)}
 /* Keep hard-coded meaning colors (do not retint): First Warn, Weather Day, top-model neon */
 html[data-theme=cyberpunk] .flag.l1,html[data-theme=cyberpunk] .fwbadge.b1,html[data-theme=cyberpunk] .fwleg2 i.b1{/* First Warn */ }
 html[data-theme=cyberpunk] .tnote{color:#b8ffa6;background:#0d2a0d;border-color:var(--neon)}
+/* ===== Impeccable Polish Pass (Dec 2026) ===== */
+/* Palette & browser surface refinements (preserves #FF1493, #39FF14, #E10600, #FF00FF & all model colors) */
+html[data-theme=cyberpunk]{--mut:#b4cade}
+::selection{background:color-mix(in srgb,var(--brand) 32%,transparent);color:var(--ink)}
+html[data-scheme=dark] ::selection{background:rgba(0,231,255,.28);color:#fff}
+a{text-underline-offset:3px}
+*{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--brand) 40%,var(--line)) transparent}
+
+/* Keyboard focus & reduced motion (WCAG AA) */
+:where(a,button,select,input,summary,[tabindex]):focus-visible{
+  outline:2px solid var(--brand);outline-offset:2px;border-radius:6px
+}
+html[data-theme=cyberpunk] :where(a,button,select,input,summary,[tabindex]):focus-visible{
+  outline-color:#00e7ff;box-shadow:0 0 0 4px rgba(0,231,255,.22)
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
+/* Header single-row alignment on desktop & compact layout on mobile */
+@media(min-width:1100px){
+  header.top{flex-wrap:nowrap;padding:13px 22px;gap:16px}
+  header.top .brand{min-width:0;flex:1 1 auto}
+  header.top .hright{flex:0 0 auto;flex-wrap:nowrap}
+  header.top h1{font-size:1.58rem}
+}
+header.top .obs{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-height:40px;padding:7px 13px;line-height:1.25}
+header.top .obs .s{opacity:.92}
+.themesel{flex-direction:row;align-items:center;gap:8px}
+.thlab{font-size:.72rem;letter-spacing:.08em;opacity:.92;white-space:nowrap}
+.themesel-in{height:40px;min-width:148px;font-size:.86rem}
+
+/* NWS Alert banners: WCAG AA contrast + tighter vertical footprint */
+.banner{margin-top:8px;padding:9px 16px;border-radius:12px;line-height:1.38;font-size:.94rem}
+.banner+.banner{margin-top:6px}
+.banner.warn{background:#c41e35;color:#fff;border:1px solid rgba(255,255,255,.18);box-shadow:0 2px 8px rgba(196,30,53,.28)}
+.banner.warn b{font-weight:800;letter-spacing:-.01em}
+.banner.warn .s{color:#fff;opacity:.94;font-weight:500}
+.fwtop{margin-top:8px;padding:9px 16px;line-height:1.4}
+.fwtop a{display:inline-block;padding:4px 0}
+html[data-scheme=dark] .fwtop .x1{color:#ff6b6b;font-weight:800}
+html[data-scheme=dark] .fwtop .x2{color:#ff85ff;font-weight:700}
+
+/* Hero & heading rhythm */
+h1,h2,h3,.hmood{text-wrap:balance}
+h2{margin:26px 0 11px}
+.hero{margin:14px 0 6px;padding:18px 22px;gap:12px}
+.hsum{line-height:1.45;margin-top:5px}
+.hchip{font-variant-numeric:tabular-nums;padding:7px 13px}
+
+/* Tabular numerals & readable micro-text floor (>= 11.5px) */
+.day,.hi,.lo,.temps,.obs,.pod,.k5home,.tile,table,td,th{font-variant-numeric:tabular-nums}
+.intb{font-size:.72rem;padding:3px 9px}
+.amlab{font-size:.72rem!important;letter-spacing:.04em;opacity:.9}
+.blendlab{font-size:.75rem!important;letter-spacing:.02em}
+.fwbadge{font-size:.72rem!important;padding:3px 8px;letter-spacing:.04em}
+.why,.cons,.feels,.ftsub{font-size:.76rem!important;line-height:1.35}
+.day{transition:transform .18s cubic-bezier(.16,1,.3,1),border-color .18s ease,box-shadow .18s ease}
+.day:hover{transform:translateY(-2px)}
+
+/* Touch targets on action links & jump pills */
+a.more{display:inline-flex;align-items:center;min-height:36px;padding:4px 10px;margin:-4px -10px;border-radius:8px;font-weight:700;transition:background .15s}
+a.more:hover{background:color-mix(in srgb,var(--brand) 12%,transparent)}
+.jump{min-height:36px;display:inline-flex;align-items:center;padding:6px 13px;font-size:.84rem}
+footer.foot a{display:inline-flex;align-items:center;min-height:36px;padding:4px 6px}
+
+/* Data tables: crisp contrast, sticky headers & comfortable scanning */
+table{border-collapse:separate;border-spacing:0}
+th,td{padding:7px 10px}
+tbody tr{transition:background .12s ease}
+html[data-scheme=light] tbody tr:hover td:not(.ctop){background:rgba(11,79,138,.05)}
+html[data-scheme=dark] tbody tr:hover td:not(.ctop){background:rgba(0,231,255,.07)}
+.tw th,.tblwrap th{position:sticky;top:0;z-index:2}
+
+/* Mobile polish (<= 640px): compact header, swipe-hinted tab bar, tighter alerts */
+@media(max-width:640px){
+  header.top{padding:10px 12px;gap:8px}
+  header.top .brand{gap:10px}
+  header.top .logo{width:38px;height:38px;font-size:21px;border-radius:11px}
+  header.top h1{font-size:1.14rem;line-height:1.18}
+  header.top .sub{font-size:.78rem;margin-top:3px;line-height:1.3}
+  header.top .hright{width:100%;justify-content:space-between;gap:8px}
+  header.top .obs{flex:1 1 auto;min-height:36px;padding:6px 10px;font-size:.8rem;border-radius:11px}
+  .themesel{flex:0 0 auto;flex-direction:column;align-items:flex-end;gap:2px}
+  .thlab{font-size:.68rem}
+  .themesel-in{height:36px;min-width:128px;font-size:.8rem;padding:0 24px 0 8px}
+  .tabsin{scroll-snap-type:x proximity;padding:6px 26px 6px 8px;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 26px),transparent)}
+  .tab{scroll-snap-align:start;min-height:40px;padding:7px 12px;font-size:.85rem}
+  .banner{margin-top:6px;padding:7px 12px;font-size:.84rem;border-radius:10px}
+  .banner+.banner{margin-top:5px}
+  .fwtop{margin-top:6px;padding:8px 12px;font-size:.84rem}
+  .hero{margin:10px 0 4px;padding:14px 15px;border-radius:16px}
+  .hmood{font-size:1.38rem}
+  .hsum{font-size:.86rem}
+  .hchips{flex-direction:row;flex-wrap:wrap;gap:6px;width:100%}
+  .hchip{flex:1 1 auto;padding:6px 10px;font-size:.82rem;text-align:center}
+}

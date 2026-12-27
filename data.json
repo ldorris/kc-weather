@@ -1,20 +1,35 @@
 {
- "generated": "2026-12-26T16:57:42.394139-06:00",
+ "generated": "2026-12-27T03:54:07.050486-06:00",
  "status": [
   {
-   "source": "HRRR direct",
+   "source": "NWS EAX AFD",
    "ok": true,
-   "detail": "run 2026-12-26 18 UTC (newest complete on AWS; reused, 0 downloads)"
+   "detail": "2026-12-27T09:09:00+00:00"
   },
   {
-   "source": "NOAA AI GFS direct",
+   "source": "ICON direct",
+   "ok": false,
+   "detail": "no complete ICON 00/12Z run on opendata.dwd.de (newest 2026-12-27 00Z) \u2014 trying Open-Meteo / last good"
+  },
+  {
+   "source": "Open-Meteo ICON",
    "ok": true,
-   "detail": "run 2026-12-26 06 UTC (newest complete on AWS; reused, 0 downloads)"
+   "detail": "run 2026-12-27 00 UTC via icon_seamless"
+  },
+  {
+   "source": "NWS active alerts (EAX+TOP via DMA points)",
+   "ok": true,
+   "detail": "0 active"
   },
   {
    "source": "SPC Day 1 outlook",
    "ok": true,
    "detail": "None"
+  },
+  {
+   "source": "NWS point forecast Kansas City (KCI)",
+   "ok": true,
+   "detail": "office EAX"
   },
   {
    "source": "SPC Day 2 outlook",
@@ -27,19 +42,19 @@
    "detail": "None"
   },
   {
-   "source": "NWS EAX AFD",
+   "source": "NWS point forecast St. Joseph",
    "ok": true,
-   "detail": "2026-12-26T20:30:00+00:00"
+   "detail": "office EAX"
   },
   {
-   "source": "NBM direct",
+   "source": "NWS KMCI latest obs",
    "ok": true,
-   "detail": "run 2026-12-26 18 UTC (newest complete on AWS; reused, 0 downloads)"
+   "detail": "2026-12-27T08:53:00+00:00"
   },
   {
    "source": "NWS official daily Kansas City (KCI)",
    "ok": true,
-   "detail": "EAX/39,60 \u00b7 9 days max/min/QPF"
+   "detail": "EAX/39,60 \u00b7 10 days max/min/QPF"
   },
   {
    "source": "NWS gridpoint Kansas City (KCI)",
@@ -47,9 +62,79 @@
    "detail": "EAX/39,60"
   },
   {
-   "source": "GEM direct",
+   "source": "NWS official daily St. Joseph",
    "ok": true,
-   "detail": "run 2026-12-26 12 UTC (newest complete on AWS; reused, 0 downloads)"
+   "detail": "EAX/34,81 \u00b7 10 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint St. Joseph",
+   "ok": true,
+   "detail": "EAX/34,81"
+  },
+  {
+   "source": "NWS official daily Lawrence",
+   "ok": true,
+   "detail": "TOP/97,45 \u00b7 10 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint Lawrence",
+   "ok": true,
+   "detail": "TOP/97,45"
+  },
+  {
+   "source": "NWS official daily Chillicothe",
+   "ok": true,
+   "detail": "EAX/79,82 \u00b7 10 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint Chillicothe",
+   "ok": true,
+   "detail": "EAX/79,82"
+  },
+  {
+   "source": "NWS official daily Sedalia",
+   "ok": true,
+   "detail": "EAX/91,33 \u00b7 10 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint Sedalia",
+   "ok": true,
+   "detail": "EAX/91,33"
+  },
+  {
+   "source": "NWS official daily Clinton",
+   "ok": true,
+   "detail": "EAX/72,18 \u00b7 10 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint Clinton",
+   "ok": true,
+   "detail": "EAX/72,18"
+  },
+  {
+   "source": "NOAA AI GFS direct",
+   "ok": true,
+   "detail": "run 2026-12-26 18 UTC (newest dir 2026-12-27 06 UTC still arriving); 35 steps, 112 MB, 7 s"
+  },
+  {
+   "source": "NWS official daily Butler",
+   "ok": true,
+   "detail": "EAX/53,13 \u00b7 10 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint Butler",
+   "ok": true,
+   "detail": "EAX/53,13"
+  },
+  {
+   "source": "NWS official daily Olathe",
+   "ok": true,
+   "detail": "EAX/35,41 \u00b7 10 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint Olathe",
+   "ok": true,
+   "detail": "EAX/35,41"
   },
   {
    "source": "NWS gridpoint KCI (First Warn fields)",
@@ -72,6 +157,16 @@
    "detail": "no area over KC"
   },
   {
+   "source": "NWS official daily Lee's Summit",
+   "ok": true,
+   "detail": "EAX/51,42 \u00b7 10 days max/min/QPF"
+  },
+  {
+   "source": "NWS gridpoint Lee's Summit",
+   "ok": true,
+   "detail": "EAX/51,42"
+  },
+  {
    "source": "SPC Day 7 outlook (15%/30% areas)",
    "ok": true,
    "detail": "no area over KC"
@@ -84,97 +179,37 @@
   {
    "source": "NWS KMCI observations (yesterday, First Warn day 1)",
    "ok": true,
-   "detail": "22 obs; high 46\u00b0F"
-  },
-  {
-   "source": "NWS official daily St. Joseph",
-   "ok": true,
-   "detail": "EAX/34,81 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint St. Joseph",
-   "ok": true,
-   "detail": "EAX/34,81"
-  },
-  {
-   "source": "ICON direct",
-   "ok": false,
-   "detail": "no complete ICON 00/12Z run on opendata.dwd.de (newest 2026-12-26 12Z) \u2014 trying Open-Meteo / last good"
-  },
-  {
-   "source": "NWS official daily Lawrence",
-   "ok": true,
-   "detail": "TOP/97,45 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint Lawrence",
-   "ok": true,
-   "detail": "TOP/97,45"
-  },
-  {
-   "source": "NWS official daily Chillicothe",
-   "ok": true,
-   "detail": "EAX/79,82 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint Chillicothe",
-   "ok": true,
-   "detail": "EAX/79,82"
+   "detail": "22 obs; high 45\u00b0F"
   },
   {
    "source": "ECMWF AIFS direct",
    "ok": true,
-   "detail": "run 2026-12-26 12 UTC (ECMWF open data; reused, 0 downloads)"
-  },
-  {
-   "source": "Open-Meteo ICON",
-   "ok": true,
-   "detail": "run 2026-12-26 12 UTC via icon_seamless"
+   "detail": "run 2026-12-27 00 UTC (ECMWF open data); 35 steps, 98 MB"
   },
   {
    "source": "GFS MOS (MAV) (IEM MOS API)",
    "ok": true,
-   "detail": "run 2026-12-26 18 UTC; 21 rows to Tue 12/29 12 PM CT; 3 days max/min"
-  },
-  {
-   "source": "NWS official daily Sedalia",
-   "ok": true,
-   "detail": "EAX/91,33 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint Sedalia",
-   "ok": true,
-   "detail": "EAX/91,33"
+   "detail": "run 2026-12-27 00 UTC; 21 rows to Tue 12/29 6 PM CT; 3 days max/min"
   },
   {
    "source": "GFS MOS ext (MEX) (IEM MOS API)",
    "ok": true,
-   "detail": "run 2026-12-26 12 UTC; 15 rows to Sun 1/3 6 AM CT; 8 days max/min"
+   "detail": "run 2026-12-27 00 UTC; 15 rows to Sun 1/3 6 PM CT; 8 days max/min"
   },
   {
    "source": "LAMP (IEM MOS API)",
    "ok": true,
-   "detail": "run 2026-12-26 22 UTC; 38 rows to Mon 12/28 6 AM CT; 1 days max/min"
+   "detail": "run 2026-12-27 09 UTC; 38 rows to Mon 12/28 5 PM CT; 2 days max/min"
   },
   {
    "source": "NBM station (NBS) (IEM MOS API)",
    "ok": true,
-   "detail": "run 2026-12-26 18 UTC; 23 rows to Tue 12/29 12 PM CT; 3 days max/min"
-  },
-  {
-   "source": "NWS official daily Clinton",
-   "ok": true,
-   "detail": "EAX/72,18 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint Clinton",
-   "ok": true,
-   "detail": "EAX/72,18"
+   "detail": "run 2026-12-27 06 UTC; 23 rows to Wed 12/30 12 AM CT; 3 days max/min"
   },
   {
    "source": "NBM station ext (NBE) (IEM MOS API)",
    "ok": true,
-   "detail": "run 2026-12-26 12 UTC; 21 rows to Wed 1/6 6 AM CT; 11 days max/min"
+   "detail": "run 2026-12-27 00 UTC; 21 rows to Wed 1/6 6 PM CT; 11 days max/min"
   },
   {
    "source": "NAM MOS (MET)",
@@ -182,69 +217,34 @@
    "detail": "not fetched: retired by NWS with the NAM on 2026-11-03 12Z (Service Change Notice 26-47); last IEM run 2026-11-03 00Z"
   },
   {
-   "source": "NWS active alerts (EAX+TOP via DMA points)",
+   "source": "HRRR direct",
    "ok": true,
-   "detail": "0 active"
-  },
-  {
-   "source": "NWS point forecast Kansas City (KCI)",
-   "ok": true,
-   "detail": "office EAX"
-  },
-  {
-   "source": "NWS official daily Butler",
-   "ok": true,
-   "detail": "EAX/53,13 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint Butler",
-   "ok": true,
-   "detail": "EAX/53,13"
-  },
-  {
-   "source": "NWS point forecast St. Joseph",
-   "ok": true,
-   "detail": "office EAX"
-  },
-  {
-   "source": "NWS KMCI latest obs",
-   "ok": true,
-   "detail": "2026-12-26T20:53:00+00:00"
-  },
-  {
-   "source": "NWS official daily Olathe",
-   "ok": true,
-   "detail": "EAX/35,41 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint Olathe",
-   "ok": true,
-   "detail": "EAX/35,41"
-  },
-  {
-   "source": "NWS official daily Lee's Summit",
-   "ok": true,
-   "detail": "EAX/51,42 \u00b7 9 days max/min/QPF"
-  },
-  {
-   "source": "NWS gridpoint Lee's Summit",
-   "ok": true,
-   "detail": "EAX/51,42"
+   "detail": "run 2026-12-27 06 UTC; 49 steps, 506 MB, 24 s"
   },
   {
    "source": "GFS direct",
    "ok": true,
-   "detail": "run 2026-12-26 18 UTC; 142 steps, 915 MB, 8 s"
+   "detail": "run 2026-12-27 00 UTC (newest dir 2026-12-27 06 UTC still arriving); 144 steps, 931 MB, 42 s"
   },
   {
-   "source": "RRFS (NOMADS)",
+   "source": "NBM direct",
    "ok": true,
-   "detail": "run 2026-12-26 18 UTC (v1.0, to f084; newest synoptic upstream 2026-12-26 18 UTC); 85 steps, 1165 MB, 172 hits, 86 s"
+   "detail": "run 2026-12-27 06 UTC; 97 steps, 1109 MB, 44 s"
   },
   {
    "source": "ECMWF IFS direct",
    "ok": true,
-   "detail": "run 2026-12-26 12 UTC (ECMWF open data 0.1 deg); 57 steps, 1351 MB; upgraded from 0.25 deg"
+   "detail": "run 2026-12-27 00 UTC (ECMWF open data 0.1 deg); 59 steps, 1419 MB"
+  },
+  {
+   "source": "GEM direct",
+   "ok": true,
+   "detail": "run 2026-12-27 00 UTC; 119 steps, 1597 MB, 97 s"
+  },
+  {
+   "source": "RRFS (NOMADS)",
+   "ok": true,
+   "detail": "run 2026-12-27 06 UTC (v1.0, to f084; newest synoptic upstream 2026-12-27 06 UTC); 85 steps, 1150 MB, 173 hits, 120 s"
   },
   {
    "source": "KMCI morning-low obs (IEM)",
@@ -254,12 +254,12 @@
   {
    "source": "Homemade MOS (bias-corrected HRRR/RRFS)",
    "ok": true,
-   "detail": "HRRR hi D0 +0.0\u00b0F n=27, D1 +1.6\u00b0F n=30, D2 n=0 (too few), D3 n=0 (too few); HRRR lo D1 -1.8\u00b0F n=30, D2 n=0 (too few), D3 n=0 (too few); RRFS hi D0 +1.8\u00b0F n=30, D1 +1.6\u00b0F n=30, D2 +2.3\u00b0F n=30, D3 n=0 ("
+   "detail": "HRRR hi D0 +0.0\u00b0F n=26, D1 +1.7\u00b0F n=29, D2 n=0 (too few), D3 n=0 (too few); HRRR lo D1 -1.8\u00b0F n=29, D2 n=0 (too few), D3 n=0 (too few); RRFS hi D0 +1.9\u00b0F n=29, D1 +1.7\u00b0F n=29, D2 +2.3\u00b0F n=29, D3 n=0 ("
   },
   {
    "source": "GEM precip scoring (ours; forecastscores GEM rain is all 0.0)",
    "ok": true,
-   "detail": "forecast-days: 180 from our archived GEM runs, 564 from our self-scoring back history, 24 forecastscores zeros removed"
+   "detail": "forecast-days: 180 from our archived GEM runs, 556 from our self-scoring back history, 32 forecastscores zeros removed"
   },
   {
    "source": "Site verification vs KMCI (MEX, HRRR/RRFS bias-corrected)",
@@ -269,17 +269,17 @@
   {
    "source": "SpaceXAI (Grok Bot daily KCI forecast log)",
    "ok": true,
-   "detail": "log issued SAT 12/26 4:26 PM CT; 10 days of high/low/rain chance; age 0 h; 245 forecast-days in the KMCI record; 40 logs; lows bias-corrected D1 -1.8\u00b0F (n=30), D2 -1.8\u00b0F (n=30), D3 -1.5\u00b0F (n=30), D4 -"
+   "detail": "log issued SAT 12/26 4:26 PM CT; 9 days of high/low/rain chance; age 12 h; 245 forecast-days in the KMCI record; 40 logs; lows bias-corrected D1 -1.8\u00b0F (n=30), D2 -1.8\u00b0F (n=30), D3 -1.5\u00b0F (n=30), D4 -"
   },
   {
    "source": "MOSMIX (DWD open data, station 72446 KMCI)",
    "ok": true,
-   "detail": "run 2026-12-26 21 UTC (12/26 3 PM CT); 11 days of daily high/morning low; 246 hourly temps; age 2 h"
+   "detail": "run 2026-12-27 03 UTC (12/26 9 PM CT); 11 days of daily high/morning low; 244 hourly temps; age 7 h"
   },
   {
    "source": "KCTV Super Blend log",
    "ok": true,
-   "detail": "issue 2026-12-26 (8 days) -> 2026-12-26.json"
+   "detail": "issue 2026-12-27 (8 days) -> 2026-12-27.json"
   },
   {
    "source": "KCTV Super Blend scoring",
@@ -289,529 +289,594 @@
   {
    "source": "First Warn flags",
    "ok": true,
-   "detail": "First Warn: SAT 1/2/27 (rain 53%, PM commute). First Warn Weather Day: none."
+   "detail": "First Warn: SUN 1/3/27 (rain 71%, AM commute, PM commute). First Warn Weather Day: none."
   },
   {
    "source": "Caution notes",
    "ok": true,
-   "detail": "NBM nbm-front; GFS gfs-stable; ECMWF IFS ifs-t1; ECMWF IFS ifs-t2; ECMWF AIFS measured-tmax; ECMWF IFS measured-tmax; ECMWF IFS measured-tmin; GEM measured-tmax; GEM measured-tmin; GFS measured-tmin; "
+   "detail": "NBM nbm-front; GFS gfs-stable; ECMWF IFS ifs-t1; ECMWF IFS ifs-t2; ECMWF IFS ifs-p8; ECMWF AIFS measured-tmax; ECMWF IFS measured-tmax; ECMWF IFS measured-tmin; GEM measured-tmax; GEM measured-tmin; G"
   }
  ],
  "models": [
   {
    "id": "ecmwf_ifs025",
    "label": "ECMWF IFS",
-   "run": "2026-12-26 12 UTC",
+   "run": "2026-12-27 00 UTC",
    "error": null,
-   "src": "ECMWF open data 0.1 deg direct GRIB2 (57 steps, 1351 MB, 93 s); upgraded from 0.25 deg of the same cycle",
-   "upstream": "2026-12-26 12 UTC"
+   "src": "ECMWF open data 0.1 deg direct GRIB2 (59 steps, 1419 MB, 87 s)",
+   "upstream": "2026-12-27 00 UTC"
   },
   {
    "id": "ecmwf_aifs025_single",
    "label": "ECMWF AIFS",
-   "run": "2026-12-26 12 UTC",
+   "run": "2026-12-27 00 UTC",
    "error": null,
-   "src": "ECMWF open data direct GRIB2 (33 steps, 92 MB, 18 s) \u2014 unchanged run reused (0 downloads)",
-   "upstream": "2026-12-26 12 UTC"
+   "src": "ECMWF open data direct GRIB2 (35 steps, 98 MB, 20 s)",
+   "upstream": "2026-12-27 00 UTC"
   },
   {
    "id": "gfs_global",
    "label": "GFS",
-   "run": "2026-12-26 18 UTC",
+   "run": "2026-12-27 00 UTC",
    "error": null,
-   "src": "NOAA GFS 0.25\u00b0 (AWS noaa-gfs-bdp-pds) direct GRIB2 (142 steps, 915 MB, 8 s)",
-   "upstream": "2026-12-26 18 UTC"
+   "src": "NOAA GFS 0.25\u00b0 (AWS noaa-gfs-bdp-pds) direct GRIB2 (144 steps, 931 MB, 42 s)",
+   "upstream": "2026-12-27 06 UTC"
   },
   {
    "id": "ncep_aigfs025",
    "label": "NOAA AI GFS",
-   "run": "2026-12-26 06 UTC",
+   "run": "2026-12-26 18 UTC",
    "error": null,
-   "src": "NOAA AI GFS 0.25\u00b0 (AWS noaa-nws-graphcastgfs-pds) direct GRIB2 (34 steps, 109 MB, 9 s) \u2014 unchanged run reused (0 downloads)",
-   "upstream": "2026-12-26 18 UTC"
+   "src": "NOAA AI GFS 0.25\u00b0 (AWS noaa-nws-graphcastgfs-pds) direct GRIB2 (35 steps, 112 MB, 7 s)",
+   "upstream": "2026-12-27 06 UTC"
   },
   {
    "id": "ncep_hrrr_conus",
    "label": "HRRR",
-   "run": "2026-12-26 18 UTC",
+   "run": "2026-12-27 06 UTC",
    "error": null,
-   "src": "NOAA HRRR 3 km (AWS noaa-hrrr-bdp-pds) direct GRIB2 (49 steps, 503 MB, 6 s) \u2014 unchanged run reused (0 downloads)",
-   "upstream": "2026-12-26 18 UTC"
+   "src": "NOAA HRRR 3 km (AWS noaa-hrrr-bdp-pds) direct GRIB2 (49 steps, 506 MB, 24 s)",
+   "upstream": "2026-12-27 06 UTC"
   },
   {
    "id": "icon_seamless",
    "label": "ICON",
-   "run": "2026-12-26 12 UTC",
+   "run": "2026-12-27 00 UTC",
    "error": null,
    "src": "Open-Meteo icon_seamless (fallback: direct feed failed)",
-   "upstream": "2026-12-26 12 UTC"
+   "upstream": "2026-12-27 00 UTC"
   },
   {
    "id": "ncep_nbm_conus",
    "label": "NBM",
-   "run": "2026-12-26 18 UTC",
+   "run": "2026-12-27 06 UTC",
    "error": null,
-   "src": "NOAA NBM v4 CONUS 2.5 km (AWS noaa-nbm-grib2-pds) direct GRIB2 (93 steps, 1059 MB, 41 s) \u2014 unchanged run reused (0 downloads)",
-   "upstream": "2026-12-26 18 UTC"
+   "src": "NOAA NBM v4 CONUS 2.5 km (AWS noaa-nbm-grib2-pds) direct GRIB2 (97 steps, 1109 MB, 44 s)",
+   "upstream": "2026-12-27 06 UTC"
   },
   {
    "id": "gem_global",
    "label": "GEM",
-   "run": "2026-12-26 12 UTC",
+   "run": "2026-12-27 00 UTC",
    "error": null,
-   "src": "ECCC GEM Global GDPS 15 km (MSC Datamart dd.weather.gc.ca) direct GRIB2 (120 steps, 1579 MB, 59 s) \u2014 unchanged run reused (0 downloads)",
-   "upstream": "2026-12-26 12 UTC"
+   "src": "ECCC GEM Global GDPS 15 km (MSC Datamart dd.weather.gc.ca) direct GRIB2 (119 steps, 1597 MB, 97 s)",
+   "upstream": "2026-12-27 00 UTC"
   },
   {
    "id": "rrfs",
    "label": "RRFS",
-   "run": "2026-12-26 18 UTC",
+   "run": "2026-12-27 06 UTC",
    "error": null,
-   "src": "NOMADS RRFS v1.0 3 km CONUS GRIB2 (nearest grid pt 0.45 km from KCI; 85 hourly steps, 1165 MB byte-ranges, 172 requests, 86 s)",
-   "upstream": "2026-12-26 18 UTC"
+   "src": "NOMADS RRFS v1.0 3 km CONUS GRIB2 (nearest grid pt 0.45 km from KCI; 85 hourly steps, 1150 MB byte-ranges, 173 requests, 120 s)",
+   "upstream": "2026-12-27 06 UTC"
   }
  ],
  "kc_daily_by_model": {
   "ECMWF IFS": {
-   "2026-12-26": {
-    "hi": 43.1,
-    "lo": 33.3,
-    "precip": 0.06,
-    "gust": 18.6,
-    "snow": 0.0,
-    "ice": false,
-    "complete": false,
-    "lo_cal": 31.8,
-    "lo_def": "am",
-    "lo_late": 31.8,
-    "lo_late_h": 23
-   },
    "2026-12-27": {
-    "hi": 43.7,
-    "lo": 27.1,
+    "hi": 46.4,
+    "lo": 28.5,
     "precip": 0.0,
-    "gust": 13.0,
+    "gust": 15.1,
     "snow": 0.0,
     "ice": false,
     "complete": true,
-    "lo_cal": 27.1,
+    "lo_cal": 28.5,
     "lo_def": "am",
-    "lo_late": 32.9,
+    "lo_late": 34.4,
     "lo_late_h": 10
    },
    "2026-12-28": {
-    "hi": 40.8,
-    "lo": 33.7,
-    "precip": 0.04,
-    "gust": 18.8,
-    "snow": 0.18,
+    "hi": 39.3,
+    "lo": 34.5,
+    "precip": 0.02,
+    "gust": 15.3,
+    "snow": 0.03,
     "ice": false,
     "complete": true,
-    "lo_cal": 27.6,
+    "lo_cal": 28.2,
     "lo_def": "am",
-    "lo_late": 27.6,
+    "lo_late": 28.2,
     "lo_late_h": 23
    },
    "2026-12-29": {
-    "hi": 43.9,
-    "lo": 25.7,
+    "hi": 42.7,
+    "lo": 26.6,
     "precip": 0.0,
-    "gust": 13.8,
+    "gust": 11.8,
     "snow": 0.0,
     "ice": false,
     "complete": true,
-    "lo_cal": 25.7,
+    "lo_cal": 26.6,
     "lo_def": "am",
-    "lo_late": 32.5,
-    "lo_late_h": 10
+    "lo_late": 30.1,
+    "lo_late_h": 22
    },
    "2026-12-30": {
     "hi": 48.2,
-    "lo": 32.3,
+    "lo": 30.2,
     "precip": 0.0,
-    "gust": 19.4,
+    "gust": 24.9,
     "snow": 0.0,
     "ice": false,
     "complete": true,
-    "lo_cal": 32.3,
+    "lo_cal": 30.2,
     "lo_def": "am",
-    "lo_late": 38.1,
-    "lo_late_h": 21
+    "lo_late": 37.6,
+    "lo_late_h": 10
    },
    "2026-12-31": {
-    "hi": 49.8,
+    "hi": 47.7,
     "lo": 31.2,
     "precip": 0.0,
-    "gust": 14.7,
+    "gust": 17.6,
     "snow": 0.0,
     "ice": false,
     "complete": true,
-    "lo_cal": 28.1,
+    "lo_cal": 31.2,
     "lo_def": "am",
-    "lo_late": 28.1,
+    "lo_late": 32.0,
     "lo_late_h": 23
    },
    "2027-01-01": {
-    "hi": 35.0,
-    "lo": 26.9,
+    "hi": 43.3,
+    "lo": 29.3,
     "precip": 0.0,
-    "gust": 21.6,
+    "gust": 17.4,
     "snow": 0.0,
     "ice": false,
     "complete": true,
-    "lo_cal": 26.9,
+    "lo_cal": 29.3,
     "lo_def": "am",
-    "lo_late": 32.2,
-    "lo_late_h": 10
+    "lo_late": 30.6,
+    "lo_late_h": 23
    },
    "2027-01-02": {
-    "hi": 46.8,
-    "lo": 33.3,
+    "hi": 41.5,
+    "lo": 29.8,
     "precip": 0.0,
-    "gust": 26.3,
+    "gust": 28.3,
     "snow": 0.0,
     "ice": false,
     "complete": true,
-    "lo_cal": 33.3,
+    "lo_cal": 29.8,
     "lo_def": "am",
-    "lo_late": 40.7,
-    "lo_late_h": 10
-   }
-  },
-  "ECMWF AIFS": {
-   "2026-12-26": {
-    "hi": 43.6,
-    "lo": 34.0,
-    "precip": 0.04,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": false,
-    "lo_cal": 34.0,
-    "lo_def": "am",
-    "lo_late": 36.0,
-    "lo_late_h": 23
-   },
-   "2026-12-27": {
-    "hi": 44.8,
-    "lo": 27.5,
-    "precip": 0.0,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 27.5,
-    "lo_def": "am",
-    "lo_late": 36.9,
-    "lo_late_h": 23
-   },
-   "2026-12-28": {
-    "hi": 44.1,
-    "lo": 35.4,
-    "precip": 0.02,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 34.1,
-    "lo_def": "am",
-    "lo_late": 34.1,
-    "lo_late_h": 23
-   },
-   "2026-12-29": {
-    "hi": 42.3,
-    "lo": 27.2,
-    "precip": 0.0,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 27.2,
-    "lo_def": "am",
-    "lo_late": 33.8,
-    "lo_late_h": 23
-   },
-   "2026-12-30": {
-    "hi": 48.4,
-    "lo": 31.9,
-    "precip": 0.0,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 31.9,
-    "lo_def": "am",
-    "lo_late": 41.1,
-    "lo_late_h": 23
-   },
-   "2026-12-31": {
-    "hi": 50.0,
-    "lo": 36.3,
-    "precip": 0.0,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 36.3,
-    "lo_def": "am",
-    "lo_late": 42.6,
-    "lo_late_h": 23
-   },
-   "2027-01-01": {
-    "hi": 48.2,
-    "lo": 40.6,
-    "precip": 0.01,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 40.6,
-    "lo_def": "am",
-    "lo_late": 45.2,
+    "lo_late": 37.4,
     "lo_late_h": 10
    },
-   "2027-01-02": {
-    "hi": 54.3,
-    "lo": 46.5,
-    "precip": 0.02,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 46.5,
-    "lo_def": "am",
-    "lo_late": 48.6,
-    "lo_late_h": 10
-   }
-  },
-  "GFS": {
-   "2026-12-26": {
-    "hi": 44.8,
-    "lo": 36.0,
-    "precip": 0.02,
-    "gust": 26.0,
-    "snow": 0.0,
-    "ice": false,
-    "complete": false,
-    "lo_cal": 36.0,
-    "lo_def": "cal",
-    "lo_late": 36.0,
-    "lo_late_h": 23
-   },
-   "2026-12-27": {
-    "hi": 44.8,
-    "lo": 29.7,
-    "precip": 0.0,
-    "gust": 24.0,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 29.7,
-    "lo_def": "am",
-    "lo_late": 36.3,
-    "lo_late_h": 23
-   },
-   "2026-12-28": {
-    "hi": 45.5,
-    "lo": 34.4,
-    "precip": 0.0,
-    "gust": 18.4,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 34.4,
-    "lo_def": "am",
-    "lo_late": 35.6,
-    "lo_late_h": 23
-   },
-   "2026-12-29": {
-    "hi": 45.0,
-    "lo": 31.1,
-    "precip": 0.0,
-    "gust": 21.0,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 31.1,
-    "lo_def": "am",
-    "lo_late": 37.0,
-    "lo_late_h": 23
-   },
-   "2026-12-30": {
-    "hi": 50.7,
+   "2027-01-03": {
+    "hi": 42.0,
     "lo": 37.0,
-    "precip": 0.0,
-    "gust": 31.6,
+    "precip": 0.57,
+    "gust": 33.3,
     "snow": 0.0,
     "ice": false,
     "complete": true,
     "lo_cal": 37.0,
     "lo_def": "am",
-    "lo_late": 42.2,
-    "lo_late_h": 23
-   },
-   "2026-12-31": {
-    "hi": 50.6,
-    "lo": 37.5,
-    "precip": 0.0,
-    "gust": 10.5,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 37.5,
-    "lo_def": "am",
-    "lo_late": 43.4,
-    "lo_late_h": 10
-   },
-   "2027-01-01": {
-    "hi": 57.5,
-    "lo": 41.2,
-    "precip": 0.0,
-    "gust": 20.6,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 41.2,
-    "lo_def": "am",
-    "lo_late": 45.5,
-    "lo_late_h": 23
-   },
-   "2027-01-02": {
-    "hi": 60.8,
-    "lo": 44.5,
-    "precip": 0.01,
-    "gust": 33.6,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 44.5,
-    "lo_def": "am",
-    "lo_late": 50.7,
+    "lo_late": 38.3,
     "lo_late_h": 10
    }
   },
-  "NOAA AI GFS": {
-   "2026-12-26": {
-    "hi": 42.7,
-    "lo": 32.6,
-    "precip": 0.01,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 32.6,
-    "lo_def": "am",
-    "lo_late": 35.0,
-    "lo_late_h": 23
-   },
+  "ECMWF AIFS": {
    "2026-12-27": {
-    "hi": 41.4,
-    "lo": 27.7,
-    "precip": 0.0,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 27.7,
-    "lo_def": "am",
-    "lo_late": 34.5,
-    "lo_late_h": 23
-   },
-   "2026-12-28": {
-    "hi": 40.7,
-    "lo": 33.5,
-    "precip": 0.06,
-    "gust": null,
-    "snow": 0.05,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 32.7,
-    "lo_def": "am",
-    "lo_late": 32.7,
-    "lo_late_h": 23
-   },
-   "2026-12-29": {
-    "hi": 40.6,
-    "lo": 29.6,
-    "precip": 0.0,
+    "hi": 45.7,
+    "lo": 27.4,
+    "precip": 0.01,
     "gust": null,
     "snow": 0.01,
     "ice": false,
     "complete": true,
-    "lo_cal": 29.6,
+    "lo_cal": 27.4,
     "lo_def": "am",
-    "lo_late": 33.2,
+    "lo_late": 35.6,
     "lo_late_h": 23
    },
-   "2026-12-30": {
-    "hi": 47.0,
-    "lo": 31.7,
-    "precip": 0.0,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 31.7,
-    "lo_def": "am",
-    "lo_late": 37.9,
-    "lo_late_h": 23
-   },
-   "2026-12-31": {
-    "hi": 49.2,
-    "lo": 35.1,
-    "precip": 0.0,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 35.1,
-    "lo_def": "am",
-    "lo_late": 45.0,
-    "lo_late_h": 20
-   },
-   "2027-01-01": {
-    "hi": 54.2,
-    "lo": 45.2,
-    "precip": 0.0,
-    "gust": null,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 45.2,
-    "lo_def": "am",
-    "lo_late": 51.8,
-    "lo_late_h": 10
-   },
-   "2027-01-02": {
-    "hi": 62.1,
-    "lo": 54.1,
+   "2026-12-28": {
+    "hi": 41.2,
+    "lo": 33.8,
     "precip": 0.05,
     "gust": null,
     "snow": 0.0,
     "ice": false,
     "complete": true,
-    "lo_cal": 54.1,
+    "lo_cal": 31.4,
     "lo_def": "am",
-    "lo_late": 59.0,
+    "lo_late": 31.4,
+    "lo_late_h": 23
+   },
+   "2026-12-29": {
+    "hi": 41.9,
+    "lo": 25.3,
+    "precip": 0.0,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 25.3,
+    "lo_def": "am",
+    "lo_late": 33.5,
+    "lo_late_h": 23
+   },
+   "2026-12-30": {
+    "hi": 48.6,
+    "lo": 31.1,
+    "precip": 0.0,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 31.1,
+    "lo_def": "am",
+    "lo_late": 41.0,
+    "lo_late_h": 23
+   },
+   "2026-12-31": {
+    "hi": 51.4,
+    "lo": 34.8,
+    "precip": 0.0,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 34.8,
+    "lo_def": "am",
+    "lo_late": 41.2,
+    "lo_late_h": 23
+   },
+   "2027-01-01": {
+    "hi": 47.0,
+    "lo": 35.4,
+    "precip": 0.0,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 35.4,
+    "lo_def": "am",
+    "lo_late": 42.2,
+    "lo_late_h": 23
+   },
+   "2027-01-02": {
+    "hi": 53.7,
+    "lo": 41.8,
+    "precip": 0.02,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 41.8,
+    "lo_def": "am",
+    "lo_late": 46.5,
+    "lo_late_h": 10
+   },
+   "2027-01-03": {
+    "hi": 61.6,
+    "lo": 54.1,
+    "precip": 0.37,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 47.3,
+    "lo_def": "am",
+    "lo_late": 47.3,
+    "lo_late_h": 23
+   }
+  },
+  "GFS": {
+   "2026-12-27": {
+    "hi": 45.9,
+    "lo": 30.0,
+    "precip": 0.0,
+    "gust": 25.5,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 30.0,
+    "lo_def": "am",
+    "lo_late": 37.4,
+    "lo_late_h": 23
+   },
+   "2026-12-28": {
+    "hi": 46.0,
+    "lo": 35.2,
+    "precip": 0.0,
+    "gust": 21.3,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 35.2,
+    "lo_def": "am",
+    "lo_late": 35.8,
+    "lo_late_h": 23
+   },
+   "2026-12-29": {
+    "hi": 45.7,
+    "lo": 31.6,
+    "precip": 0.0,
+    "gust": 17.9,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 31.6,
+    "lo_def": "am",
+    "lo_late": 37.1,
+    "lo_late_h": 22
+   },
+   "2026-12-30": {
+    "hi": 52.0,
+    "lo": 36.8,
+    "precip": 0.0,
+    "gust": 30.5,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 36.8,
+    "lo_def": "am",
+    "lo_late": 42.5,
+    "lo_late_h": 10
+   },
+   "2026-12-31": {
+    "hi": 50.1,
+    "lo": 36.6,
+    "precip": 0.0,
+    "gust": 9.4,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 36.6,
+    "lo_def": "am",
+    "lo_late": 43.0,
+    "lo_late_h": 10
+   },
+   "2027-01-01": {
+    "hi": 56.6,
+    "lo": 43.3,
+    "precip": 0.0,
+    "gust": 23.0,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 43.3,
+    "lo_def": "am",
+    "lo_late": 44.3,
+    "lo_late_h": 23
+   },
+   "2027-01-02": {
+    "hi": 54.8,
+    "lo": 44.2,
+    "precip": 0.0,
+    "gust": 37.2,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 44.2,
+    "lo_def": "am",
+    "lo_late": 47.6,
+    "lo_late_h": 22
+   },
+   "2027-01-03": {
+    "hi": 47.9,
+    "lo": 45.6,
+    "precip": 0.61,
+    "gust": 44.3,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 42.4,
+    "lo_def": "am",
+    "lo_late": 42.4,
+    "lo_late_h": 21
+   }
+  },
+  "NOAA AI GFS": {
+   "2026-12-27": {
+    "hi": 42.1,
+    "lo": 27.8,
+    "precip": 0.0,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 27.8,
+    "lo_def": "am",
+    "lo_late": 35.2,
+    "lo_late_h": 23
+   },
+   "2026-12-28": {
+    "hi": 42.2,
+    "lo": 34.4,
+    "precip": 0.02,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 33.8,
+    "lo_def": "am",
+    "lo_late": 33.8,
+    "lo_late_h": 23
+   },
+   "2026-12-29": {
+    "hi": 41.6,
+    "lo": 30.1,
+    "precip": 0.0,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 30.1,
+    "lo_def": "am",
+    "lo_late": 33.7,
+    "lo_late_h": 23
+   },
+   "2026-12-30": {
+    "hi": 48.3,
+    "lo": 32.5,
+    "precip": 0.0,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 32.5,
+    "lo_def": "am",
+    "lo_late": 38.7,
+    "lo_late_h": 23
+   },
+   "2026-12-31": {
+    "hi": 48.9,
+    "lo": 35.9,
+    "precip": 0.0,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 35.9,
+    "lo_def": "am",
+    "lo_late": 42.8,
+    "lo_late_h": 23
+   },
+   "2027-01-01": {
+    "hi": 50.7,
+    "lo": 41.2,
+    "precip": 0.0,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 41.2,
+    "lo_def": "am",
+    "lo_late": 47.7,
+    "lo_late_h": 10
+   },
+   "2027-01-02": {
+    "hi": 59.4,
+    "lo": 49.6,
+    "precip": 0.07,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 49.6,
+    "lo_def": "am",
+    "lo_late": 56.6,
+    "lo_late_h": 10
+   },
+   "2027-01-03": {
+    "hi": 59.1,
+    "lo": 56.2,
+    "precip": 0.57,
+    "gust": null,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 51.2,
+    "lo_def": "am",
+    "lo_late": 51.2,
     "lo_late_h": 23
    }
   },
   "HRRR": {
-   "2026-12-26": {
-    "hi": 44.0,
-    "lo": 36.0,
+   "2026-12-27": {
+    "hi": 45.2,
+    "lo": 31.5,
     "precip": 0.0,
-    "gust": 21.7,
+    "gust": 13.8,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 31.5,
+    "lo_def": "am",
+    "lo_late": 34.7,
+    "lo_late_h": 22
+   },
+   "2026-12-28": {
+    "hi": 44.4,
+    "lo": 32.6,
+    "precip": 0.0,
+    "gust": 18.0,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 32.6,
+    "lo_def": "am",
+    "lo_late": 32.7,
+    "lo_late_h": 23
+   },
+   "2026-12-29": {
+    "hi": 32.5,
+    "lo": 32.5,
+    "precip": 0.0,
+    "gust": 9.5,
     "snow": 0.0,
     "ice": false,
     "complete": false,
-    "lo_cal": 36.0,
-    "lo_def": "cal",
-    "lo_late": 36.0,
+    "lo_cal": 32.5,
+    "lo_def": "cal"
+   }
+  },
+  "ICON": {
+   "2026-12-27": {
+    "hi": 46.5,
+    "lo": 29.9,
+    "precip": 0.0,
+    "gust": 13.2,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 29.9,
+    "lo_def": "am",
+    "lo_late": 35.7,
+    "lo_late_h": 10
+   },
+   "2026-12-28": {
+    "hi": 41.5,
+    "lo": 33.5,
+    "precip": 0.02,
+    "gust": 10.7,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 32.5,
+    "lo_def": "am",
+    "lo_late": 32.5,
     "lo_late_h": 23
    },
-   "2026-12-27": {
-    "hi": 45.9,
+   "2026-12-29": {
+    "hi": 45.0,
+    "lo": 28.2,
+    "precip": 0.0,
+    "gust": 7.4,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 28.2,
+    "lo_def": "am",
+    "lo_late": 33.3,
+    "lo_late_h": 23
+   },
+   "2026-12-30": {
+    "hi": 43.5,
     "lo": 31.4,
     "precip": 0.0,
     "gust": 16.3,
@@ -820,442 +885,328 @@
     "complete": true,
     "lo_cal": 31.4,
     "lo_def": "am",
-    "lo_late": 33.9,
-    "lo_late_h": 23
-   },
-   "2026-12-28": {
-    "hi": 43.0,
-    "lo": 32.4,
-    "precip": 0.0,
-    "gust": 22.2,
-    "snow": 0.0,
-    "ice": false,
-    "complete": false,
-    "lo_cal": 32.4,
-    "lo_def": "am",
-    "lo_late": 37.9,
-    "lo_late_h": 10
-   }
-  },
-  "ICON": {
-   "2026-12-26": {
-    "hi": 42.6,
-    "lo": 32.8,
-    "precip": 0.04,
-    "gust": 17.9,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 32.8,
-    "lo_def": "am",
-    "lo_late": 33.2,
-    "lo_late_h": 23
-   },
-   "2026-12-27": {
-    "hi": 45.2,
-    "lo": 30.1,
-    "precip": 0.0,
-    "gust": 13.2,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 30.1,
-    "lo_def": "am",
-    "lo_late": 34.9,
-    "lo_late_h": 10
-   },
-   "2026-12-28": {
-    "hi": 44.4,
-    "lo": 34.6,
-    "precip": 0.0,
-    "gust": 20.4,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 34.6,
-    "lo_def": "am",
-    "lo_late": 35.6,
-    "lo_late_h": 23
-   },
-   "2026-12-29": {
-    "hi": 43.2,
-    "lo": 29.8,
-    "precip": 0.0,
-    "gust": 10.5,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 29.8,
-    "lo_def": "am",
-    "lo_late": 34.3,
-    "lo_late_h": 10
-   },
-   "2026-12-30": {
-    "hi": 51.6,
-    "lo": 34.2,
-    "precip": 0.0,
-    "gust": 22.1,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 34.2,
-    "lo_def": "am",
-    "lo_late": 40.3,
+    "lo_late": 35.1,
     "lo_late_h": 10
    },
    "2026-12-31": {
-    "hi": 48.2,
-    "lo": 35.3,
-    "precip": 0.0,
-    "gust": 13.6,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 35.3,
-    "lo_def": "am",
-    "lo_late": 36.1,
-    "lo_late_h": 23
-   },
-   "2027-01-01": {
-    "hi": 52.2,
-    "lo": 34.2,
-    "precip": 0.0,
-    "gust": 14.5,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 34.2,
-    "lo_def": "am",
-    "lo_late": 42.1,
-    "lo_late_h": 10
-   },
-   "2027-01-02": {
-    "hi": 62.1,
-    "lo": 49.8,
-    "precip": 0.0,
-    "gust": 23.3,
-    "snow": 0.0,
-    "ice": false,
-    "complete": false,
-    "lo_cal": 49.8,
-    "lo_def": "am",
-    "lo_late": 53.9,
-    "lo_late_h": 10
-   }
-  },
-  "NBM": {
-   "2026-12-26": {
-    "hi": 42.4,
-    "lo": 34.1,
-    "precip": 0.03,
-    "gust": 14.1,
-    "snow": 0.0,
-    "ice": false,
-    "complete": false,
-    "lo_cal": 34.1,
-    "lo_def": "cal",
-    "lo_late": 34.1,
-    "lo_late_h": 23
-   },
-   "2026-12-27": {
-    "hi": 43.4,
-    "lo": 26.2,
-    "precip": 0.0,
-    "gust": 12.1,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 26.2,
-    "lo_def": "am",
-    "lo_late": 32.5,
-    "lo_late_h": 10
-   },
-   "2026-12-28": {
-    "hi": 42.0,
-    "lo": 31.9,
-    "precip": 0.0,
-    "gust": 8.7,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 31.0,
-    "lo_def": "am",
-    "lo_late": 31.0,
-    "lo_late_h": 23
-   },
-   "2026-12-29": {
-    "hi": 44.2,
-    "lo": 27.4,
-    "precip": 0.0,
-    "gust": 10.5,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 27.4,
-    "lo_def": "am",
-    "lo_late": 31.9,
-    "lo_late_h": 10
-   },
-   "2026-12-30": {
-    "hi": 49.6,
-    "lo": 34.2,
-    "precip": 0.0,
-    "gust": 21.3,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 34.2,
-    "lo_def": "am",
-    "lo_late": 38.1,
-    "lo_late_h": 23
-   },
-   "2026-12-31": {
-    "hi": 50.8,
-    "lo": 33.0,
-    "precip": 0.0,
-    "gust": 8.1,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 33.0,
-    "lo_def": "am",
-    "lo_late": 38.1,
-    "lo_late_h": 10
-   },
-   "2027-01-01": {
-    "hi": 54.4,
-    "lo": 39.3,
-    "precip": 0.0,
-    "gust": 14.5,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 39.3,
-    "lo_def": "am",
-    "lo_late": 44.2,
-    "lo_late_h": 10
-   },
-   "2027-01-02": {
-    "hi": 57.8,
-    "lo": 47.0,
-    "precip": 0.04,
-    "gust": 29.1,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 47.0,
-    "lo_def": "am",
-    "lo_late": 49.9,
-    "lo_late_h": 10
-   }
-  },
-  "GEM": {
-   "2026-12-26": {
-    "hi": 42.0,
-    "lo": 28.9,
-    "precip": 0.04,
-    "gust": 19.0,
-    "snow": 0.0,
-    "ice": false,
-    "complete": false,
-    "lo_cal": 28.9,
-    "lo_def": "am",
-    "lo_late": 32.2,
-    "lo_late_h": 23
-   },
-   "2026-12-27": {
-    "hi": 44.2,
-    "lo": 19.4,
-    "precip": 0.0,
-    "gust": 18.0,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 19.4,
-    "lo_def": "am",
-    "lo_late": 27.3,
-    "lo_late_h": 10
-   },
-   "2026-12-28": {
-    "hi": 43.1,
-    "lo": 29.0,
-    "precip": 0.0,
-    "gust": 32.2,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 23.2,
-    "lo_def": "am",
-    "lo_late": 23.2,
-    "lo_late_h": 23
-   },
-   "2026-12-29": {
-    "hi": 47.4,
-    "lo": 15.8,
-    "precip": 0.0,
-    "gust": 14.3,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 15.8,
-    "lo_def": "am",
-    "lo_late": 24.4,
-    "lo_late_h": 10
-   },
-   "2026-12-30": {
-    "hi": 49.0,
-    "lo": 26.7,
-    "precip": 0.0,
-    "gust": 23.5,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 26.7,
-    "lo_def": "am",
-    "lo_late": 28.6,
-    "lo_late_h": 23
-   },
-   "2026-12-31": {
-    "hi": 48.5,
-    "lo": 22.9,
-    "precip": 0.0,
-    "gust": 4.3,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 22.9,
-    "lo_def": "am",
-    "lo_late": 28.6,
-    "lo_late_h": 10
-   },
-   "2027-01-01": {
-    "hi": 55.6,
-    "lo": 25.1,
-    "precip": 0.0,
-    "gust": 18.6,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 25.1,
-    "lo_def": "am",
-    "lo_late": 33.2,
-    "lo_late_h": 10
-   },
-   "2027-01-02": {
-    "hi": 52.5,
-    "lo": 36.7,
-    "precip": 0.02,
-    "gust": 32.4,
-    "snow": 0.0,
-    "ice": false,
-    "complete": true,
-    "lo_cal": 36.7,
-    "lo_def": "am",
-    "lo_late": 43.9,
-    "lo_late_h": 10
-   }
-  },
-  "RRFS": {
-   "2026-12-26": {
-    "hi": 45.6,
-    "lo": 37.3,
-    "precip": 0.01,
-    "gust": 30.2,
-    "snow": 0.0,
-    "ice": false,
-    "complete": false,
-    "lo_cal": 37.3,
-    "lo_def": "cal",
-    "lo_late": 37.3,
-    "lo_late_h": 23
-   },
-   "2026-12-27": {
-    "hi": 45.8,
+    "hi": 48.9,
     "lo": 31.4,
     "precip": 0.0,
-    "gust": 14.5,
+    "gust": 15.0,
     "snow": 0.0,
     "ice": false,
     "complete": true,
     "lo_cal": 31.4,
     "lo_def": "am",
-    "lo_late": 35.7,
+    "lo_late": 36.1,
+    "lo_late_h": 10
+   },
+   "2027-01-01": {
+    "hi": 52.0,
+    "lo": 38.0,
+    "precip": 0.0,
+    "gust": 12.5,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 38.0,
+    "lo_def": "am",
+    "lo_late": 41.8,
+    "lo_late_h": 10
+   },
+   "2027-01-02": {
+    "hi": 62.8,
+    "lo": 48.7,
+    "precip": 0.0,
+    "gust": 22.1,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 48.7,
+    "lo_def": "am",
+    "lo_late": 53.8,
+    "lo_late_h": 10
+   },
+   "2027-01-03": {
+    "hi": 58.6,
+    "lo": 55.7,
+    "precip": 0.0,
+    "gust": 23.9,
+    "snow": 0.0,
+    "ice": false,
+    "complete": false,
+    "lo_cal": 55.7,
+    "lo_def": "am"
+   }
+  },
+  "NBM": {
+   "2026-12-27": {
+    "hi": 44.7,
+    "lo": 26.2,
+    "precip": 0.0,
+    "gust": 11.6,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 26.2,
+    "lo_def": "am",
+    "lo_late": 33.0,
+    "lo_late_h": 10
+   },
+   "2026-12-28": {
+    "hi": 43.4,
+    "lo": 32.5,
+    "precip": 0.0,
+    "gust": 13.0,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 31.4,
+    "lo_def": "am",
+    "lo_late": 31.4,
+    "lo_late_h": 23
+   },
+   "2026-12-29": {
+    "hi": 44.5,
+    "lo": 26.6,
+    "precip": 0.0,
+    "gust": 9.2,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 26.6,
+    "lo_def": "am",
+    "lo_late": 31.6,
+    "lo_late_h": 10
+   },
+   "2026-12-30": {
+    "hi": 49.0,
+    "lo": 33.7,
+    "precip": 0.0,
+    "gust": 17.4,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 33.7,
+    "lo_def": "am",
+    "lo_late": 37.7,
+    "lo_late_h": 23
+   },
+   "2026-12-31": {
+    "hi": 50.5,
+    "lo": 32.9,
+    "precip": 0.0,
+    "gust": 7.2,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 32.9,
+    "lo_def": "am",
+    "lo_late": 37.8,
+    "lo_late_h": 10
+   },
+   "2027-01-01": {
+    "hi": 54.1,
+    "lo": 37.6,
+    "precip": 0.0,
+    "gust": 15.9,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 37.6,
+    "lo_def": "am",
+    "lo_late": 43.1,
+    "lo_late_h": 10
+   },
+   "2027-01-02": {
+    "hi": 58.0,
+    "lo": 46.7,
+    "precip": 0.07,
+    "gust": 29.8,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 46.7,
+    "lo_def": "am",
+    "lo_late": 50.5,
+    "lo_late_h": 10
+   },
+   "2027-01-03": {
+    "hi": 54.6,
+    "lo": 49.2,
+    "precip": 0.39,
+    "gust": 30.9,
+    "snow": 0.17,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 46.4,
+    "lo_def": "am",
+    "lo_late": 46.4,
+    "lo_late_h": 23
+   }
+  },
+  "GEM": {
+   "2026-12-27": {
+    "hi": 44.7,
+    "lo": 20.2,
+    "precip": 0.0,
+    "gust": 20.8,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 20.2,
+    "lo_def": "am",
+    "lo_late": 28.4,
     "lo_late_h": 23
    },
    "2026-12-28": {
-    "hi": 44.7,
-    "lo": 33.4,
+    "hi": 44.3,
+    "lo": 26.6,
+    "precip": 0.0,
+    "gust": 22.9,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 23.9,
+    "lo_def": "am",
+    "lo_late": 23.9,
+    "lo_late_h": 23
+   },
+   "2026-12-29": {
+    "hi": 47.9,
+    "lo": 16.3,
+    "precip": 0.0,
+    "gust": 11.6,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 16.3,
+    "lo_def": "am",
+    "lo_late": 25.2,
+    "lo_late_h": 10
+   },
+   "2026-12-30": {
+    "hi": 48.7,
+    "lo": 22.5,
+    "precip": 0.0,
+    "gust": 15.8,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 22.5,
+    "lo_def": "am",
+    "lo_late": 25.5,
+    "lo_late_h": 23
+   },
+   "2026-12-31": {
+    "hi": 53.0,
+    "lo": 22.0,
+    "precip": 0.0,
+    "gust": 23.6,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 22.0,
+    "lo_def": "am",
+    "lo_late": 30.4,
+    "lo_late_h": 10
+   },
+   "2027-01-01": {
+    "hi": 55.1,
+    "lo": 31.0,
     "precip": 0.0,
     "gust": 19.2,
     "snow": 0.0,
     "ice": false,
     "complete": true,
-    "lo_cal": 33.4,
+    "lo_cal": 31.0,
     "lo_def": "am",
-    "lo_late": 34.0,
+    "lo_late": 35.5,
+    "lo_late_h": 23
+   },
+   "2027-01-02": {
+    "hi": 59.7,
+    "lo": 31.8,
+    "precip": 0.02,
+    "gust": 34.4,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 31.8,
+    "lo_def": "am",
+    "lo_late": 47.0,
+    "lo_late_h": 10
+   },
+   "2027-01-03": {
+    "hi": 58.7,
+    "lo": 56.3,
+    "precip": 0.39,
+    "gust": 48.2,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 55.4,
+    "lo_def": "am",
+    "lo_late": 55.4,
+    "lo_late_h": 18
+   }
+  },
+  "RRFS": {
+   "2026-12-27": {
+    "hi": 45.4,
+    "lo": 31.7,
+    "precip": 0.0,
+    "gust": 15.4,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 31.7,
+    "lo_def": "am",
+    "lo_late": 36.5,
+    "lo_late_h": 10
+   },
+   "2026-12-28": {
+    "hi": 43.8,
+    "lo": 33.5,
+    "precip": 0.0,
+    "gust": 19.0,
+    "snow": 0.0,
+    "ice": false,
+    "complete": true,
+    "lo_cal": 32.3,
+    "lo_def": "am",
+    "lo_late": 32.3,
     "lo_late_h": 23
    },
    "2026-12-29": {
-    "hi": 45.9,
-    "lo": 26.4,
+    "hi": 45.5,
+    "lo": 28.8,
     "precip": 0.0,
     "gust": 13.4,
     "snow": 0.0,
     "ice": false,
     "complete": true,
-    "lo_cal": 26.4,
+    "lo_cal": 28.8,
     "lo_def": "am",
-    "lo_late": 34.3,
+    "lo_late": 34.0,
     "lo_late_h": 23
    },
    "2026-12-30": {
-    "hi": 34.0,
-    "lo": 34.0,
+    "hi": 45.5,
+    "lo": 33.1,
     "precip": 0.0,
-    "gust": 13.2,
+    "gust": 26.6,
     "snow": 0.0,
     "ice": false,
     "complete": false,
-    "lo_cal": 34.0,
-    "lo_def": "cal"
+    "lo_cal": 33.1,
+    "lo_def": "am",
+    "lo_late": 39.8,
+    "lo_late_h": 10
    }
   }
  },
  "flags": [
-  {
-   "day": "2026-12-26",
-   "level": 0,
-   "reasons": [
-    "Freeze: median low \u226432\u00b0F in St. Joseph",
-    "Frost possible: median low 33-34\u00b0F in Kansas City (KCI), Lawrence, Chillicothe",
-    "Snow in 1/9 models somewhere in DMA (ECMWF IFS)"
-   ],
-   "hi": [
-    42.7,
-    42.6,
-    42.7,
-    2
-   ],
-   "lo": [
-    32.7,
-    32.6,
-    32.8,
-    2
-   ],
-   "precip": [
-    0.0,
-    0.0,
-    0.0,
-    2
-   ],
-   "gust": [
-    17.9,
-    17.9,
-    17.9,
-    1
-   ],
-   "fw_reasons": []
-  },
   {
    "day": "2026-12-27",
    "level": 0,
@@ -1263,15 +1214,15 @@
     "Freeze: median low \u226432\u00b0F in Kansas City (KCI), St. Joseph, Lawrence, Chillicothe, Sedalia, Clinton, Butler, Olathe, Lee's Summit"
    ],
    "hi": [
-    44.8,
-    41.4,
-    45.9,
+    45.4,
+    42.1,
+    46.5,
     9
    ],
    "lo": [
-    27.7,
-    19.4,
-    31.4,
+    28.5,
+    20.2,
+    31.7,
     9
    ],
    "precip": [
@@ -1281,9 +1232,9 @@
     9
    ],
    "gust": [
-    14.5,
-    12.1,
-    24.0,
+    15.1,
+    11.6,
+    25.5,
     7
    ],
    "fw_reasons": []
@@ -1292,33 +1243,33 @@
    "day": "2026-12-28",
    "level": 0,
    "reasons": [
-    "Freeze: median low \u226432\u00b0F in Chillicothe, Sedalia",
-    "Frost possible: median low 33-34\u00b0F in Kansas City (KCI), St. Joseph, Lawrence, Clinton, Butler, Olathe, Lee's Summit",
-    "Snow in 1/9 models somewhere in DMA (ECMWF IFS)"
+    "Freeze: median low \u226432\u00b0F in Chillicothe, Sedalia, Butler",
+    "Frost possible: median low 33-34\u00b0F in Kansas City (KCI), St. Joseph, Lawrence, Clinton, Olathe, Lee's Summit",
+    "Snow in 2/9 models somewhere in DMA (ECMWF IFS, ICON)"
    ],
    "hi": [
-    43.6,
-    40.7,
-    45.5,
-    8
+    43.4,
+    39.3,
+    46.0,
+    9
    ],
    "lo": [
-    33.6,
-    29.0,
-    35.4,
-    8
+    33.5,
+    26.6,
+    35.2,
+    9
    ],
    "precip": [
     0.0,
     0.0,
     0.1,
-    8
+    9
    ],
    "gust": [
-    19.0,
-    8.7,
-    32.2,
-    6
+    18.0,
+    10.7,
+    22.9,
+    7
    ],
    "fw_reasons": []
   },
@@ -1329,15 +1280,15 @@
     "Freeze: median low \u226432\u00b0F in Kansas City (KCI), St. Joseph, Lawrence, Chillicothe, Sedalia, Clinton, Butler, Olathe, Lee's Summit"
    ],
    "hi": [
-    44.0,
-    40.6,
-    47.4,
+    44.8,
+    41.6,
+    47.9,
     8
    ],
    "lo": [
-    27.3,
-    15.8,
-    31.1,
+    27.4,
+    16.3,
+    31.6,
     8
    ],
    "precip": [
@@ -1347,9 +1298,9 @@
     8
    ],
    "gust": [
-    13.6,
-    10.5,
-    21.0,
+    11.7,
+    7.4,
+    17.9,
     6
    ],
    "fw_reasons": []
@@ -1358,19 +1309,19 @@
    "day": "2026-12-30",
    "level": 0,
    "reasons": [
-    "Freeze: median low \u226432\u00b0F in St. Joseph, Chillicothe, Sedalia",
-    "Frost possible: median low 33-34\u00b0F in Kansas City (KCI), Lawrence, Clinton, Butler, Lee's Summit"
+    "Freeze: median low \u226432\u00b0F in Kansas City (KCI), St. Joseph, Chillicothe, Sedalia, Butler, Lee's Summit",
+    "Frost possible: median low 33-34\u00b0F in Lawrence, Clinton, Olathe"
    ],
    "hi": [
-    49.0,
-    47.0,
-    51.6,
+    48.6,
+    43.5,
+    52.0,
     7
    ],
    "lo": [
-    32.3,
-    26.7,
-    37.0,
+    31.4,
+    22.5,
+    36.8,
     7
    ],
    "precip": [
@@ -1380,9 +1331,9 @@
     7
    ],
    "gust": [
-    22.1,
-    19.4,
-    31.6,
+    17.4,
+    15.8,
+    30.5,
     5
    ],
    "fw_reasons": []
@@ -1391,18 +1342,19 @@
    "day": "2026-12-31",
    "level": 0,
    "reasons": [
-    "Frost possible: median low 33-34\u00b0F in Lawrence, Chillicothe"
+    "Freeze: median low \u226432\u00b0F in St. Joseph, Lawrence, Chillicothe",
+    "Frost possible: median low 33-34\u00b0F in Kansas City (KCI), Butler, Olathe, Lee's Summit"
    ],
    "hi": [
-    49.8,
-    48.2,
-    50.8,
+    50.1,
+    47.7,
+    53.0,
     7
    ],
    "lo": [
-    35.1,
-    22.9,
-    37.5,
+    32.9,
+    22.0,
+    36.6,
     7
    ],
    "precip": [
@@ -1412,9 +1364,9 @@
     7
    ],
    "gust": [
-    10.5,
-    4.3,
-    14.7,
+    15.0,
+    7.2,
+    23.6,
     5
    ],
    "fw_reasons": []
@@ -1422,17 +1374,19 @@
   {
    "day": "2027-01-01",
    "level": 0,
-   "reasons": [],
+   "reasons": [
+    "Frost possible: median low 33-34\u00b0F in Chillicothe"
+   ],
    "hi": [
-    54.2,
-    35.0,
-    57.5,
+    52.0,
+    43.3,
+    56.6,
     7
    ],
    "lo": [
-    39.3,
-    25.1,
-    45.2,
+    37.6,
+    29.3,
+    43.3,
     7
    ],
    "precip": [
@@ -1442,69 +1396,83 @@
     7
    ],
    "gust": [
-    18.6,
-    14.5,
-    21.6,
+    17.4,
+    12.5,
+    23.0,
     5
    ],
    "fw_reasons": []
   },
   {
    "day": "2027-01-02",
-   "level": 1,
+   "level": 0,
    "reasons": [],
    "hi": [
-    56.0,
-    46.8,
-    62.1,
-    6
+    58.0,
+    41.5,
+    62.8,
+    7
    ],
    "lo": [
-    45.5,
-    33.3,
-    54.1,
-    6
+    44.2,
+    29.8,
+    49.6,
+    7
    ],
    "precip": [
     0.0,
     0.0,
     0.1,
+    7
+   ],
+   "gust": [
+    29.8,
+    22.1,
+    37.2,
+    5
+   ],
+   "fw_reasons": []
+  },
+  {
+   "day": "2027-01-03",
+   "level": 1,
+   "reasons": [
+    "Wind: model-median peak gust 39 mph at KC (range 31-48)",
+    "Snow in 1/9 models somewhere in DMA (NBM)"
+   ],
+   "hi": [
+    56.7,
+    42.0,
+    61.6,
+    6
+   ],
+   "lo": [
+    51.7,
+    37.0,
+    56.3,
+    6
+   ],
+   "precip": [
+    0.5,
+    0.4,
+    0.6,
     6
    ],
    "gust": [
-    30.8,
-    26.3,
-    33.6,
+    38.8,
+    30.9,
+    48.2,
     4
    ],
    "fw_reasons": [
-    "Rain chance 53% (daytime peak 6 PM) \u00b7 NWS EAX gridpoint PoP",
-    "PM commute 4\u20137 PM: rain chance up to 53% could slow travel \u00b7 NWS PoP"
+    "Rain chance 71% (daytime peak 12 PM) \u00b7 NWS EAX gridpoint PoP",
+    "AM commute 6\u20139 AM: rain chance up to 61% could slow travel \u00b7 NWS PoP",
+    "PM commute 4\u20137 PM: rain chance up to 71% could slow travel \u00b7 NWS PoP"
    ]
   }
  ],
  "firstwarn": {
   "days": [
-   {
-    "day": "2026-12-26",
-    "label": "SAT 12/26/26",
-    "level": 0,
-    "wfd": [],
-    "fw": [],
-    "short": [],
-    "notes": [],
-    "checks": [
-     "daytime PoP max 43% (NWS)",
-     "min visibility 10.0 mi (NWS)",
-     "peak gust NWS 18 / model median 19 mph",
-     "high 46\u00b0F (NWS max temp) vs 46\u00b0F (yesterday's observed high at KCI (NWS KMCI obs))",
-     "daytime feels-like 35\u00b0F (NWS gridpoint apparent temp) vs 31\u00b0F",
-     "SPC Day 1: None"
-    ],
-    "nws_grid": true,
-    "hi": 46.0,
-    "feels": 34.8
-   },
    {
     "day": "2026-12-27",
     "label": "SUN 12/27/26",
@@ -1515,15 +1483,15 @@
     "notes": [],
     "checks": [
      "daytime PoP max 0% (NWS)",
-     "min visibility 10.0 mi (NWS)",
-     "peak gust NWS 12 / model median 14 mph",
-     "high 45\u00b0F (NWS max temp) vs 46\u00b0F (NWS max temp)",
-     "daytime feels-like 34\u00b0F (NWS gridpoint apparent temp) vs 35\u00b0F",
-     "SPC Day 2: None"
+     "min visibility 9.7 mi (NWS)",
+     "peak gust NWS 8 / model median 14 mph",
+     "high 46\u00b0F (NWS max temp) vs 45\u00b0F (yesterday's observed high at KCI (NWS KMCI obs))",
+     "daytime feels-like 35\u00b0F (NWS gridpoint apparent temp) vs 36\u00b0F",
+     "SPC Day 1: None"
     ],
     "nws_grid": true,
-    "hi": 45.0,
-    "feels": 33.5
+    "hi": 46.0,
+    "feels": 34.9
    },
    {
     "day": "2026-12-28",
@@ -1534,16 +1502,16 @@
     "short": [],
     "notes": [],
     "checks": [
-     "daytime PoP max 19% (NWS)",
+     "daytime PoP max 1% (NWS)",
      "min visibility 10.0 mi (NWS)",
-     "peak gust NWS 9 / model median 19 mph",
-     "high 44\u00b0F (NWS max temp) vs 45\u00b0F (NWS max temp)",
-     "daytime feels-like 34\u00b0F (NWS gridpoint apparent temp) vs 34\u00b0F",
-     "SPC Day 3: None"
+     "peak gust NWS 13 / model median 18 mph",
+     "high 46\u00b0F (NWS max temp) vs 46\u00b0F (NWS max temp)",
+     "daytime feels-like 35\u00b0F (NWS gridpoint apparent temp) vs 35\u00b0F",
+     "SPC Day 2: None"
     ],
     "nws_grid": true,
-    "hi": 44.0,
-    "feels": 33.7
+    "hi": 46.0,
+    "feels": 35.1
    },
    {
     "day": "2026-12-29",
@@ -1556,13 +1524,14 @@
     "checks": [
      "daytime PoP max 0% (NWS)",
      "visibility: beyond NWS grid",
-     "peak gust NWS 10 / model median 14 mph",
-     "high 46\u00b0F (NWS max temp) vs 44\u00b0F (NWS max temp)",
-     "daytime feels-like 35\u00b0F (NWS gridpoint apparent temp) vs 34\u00b0F"
+     "peak gust NWS 9 / model median 12 mph",
+     "high 46\u00b0F (NWS max temp) vs 46\u00b0F (NWS max temp)",
+     "daytime feels-like 37\u00b0F (NWS gridpoint apparent temp) vs 35\u00b0F",
+     "SPC Day 3: None"
     ],
     "nws_grid": true,
     "hi": 46.0,
-    "feels": 35.1
+    "feels": 36.9
    },
    {
     "day": "2026-12-30",
@@ -1573,15 +1542,15 @@
     "short": [],
     "notes": [],
     "checks": [
-     "daytime PoP max 0% (NWS)",
+     "daytime PoP max 1% (NWS)",
      "visibility: beyond NWS grid",
-     "peak gust NWS 21 / model median 22 mph",
-     "high 51\u00b0F (NWS max temp) vs 46\u00b0F (NWS max temp)",
-     "daytime feels-like 38\u00b0F (NWS gridpoint apparent temp) vs 35\u00b0F"
+     "peak gust NWS 17 / model median 21 mph",
+     "high 50\u00b0F (NWS max temp) vs 46\u00b0F (NWS max temp)",
+     "daytime feels-like 38\u00b0F (NWS gridpoint apparent temp) vs 37\u00b0F"
     ],
     "nws_grid": true,
-    "hi": 51.0,
-    "feels": 38.1
+    "hi": 50.0,
+    "feels": 37.8
    },
    {
     "day": "2026-12-31",
@@ -1594,8 +1563,8 @@
     "checks": [
      "daytime PoP max 0% (NWS)",
      "visibility: beyond NWS grid",
-     "peak gust NWS 8 / model median 10 mph",
-     "high 52\u00b0F (NWS max temp) vs 51\u00b0F (NWS max temp)",
+     "peak gust NWS 7 / model median 15 mph",
+     "high 52\u00b0F (NWS max temp) vs 50\u00b0F (NWS max temp)",
      "daytime feels-like 42\u00b0F (NWS gridpoint apparent temp) vs 38\u00b0F"
     ],
     "nws_grid": true,
@@ -1613,99 +1582,109 @@
     "checks": [
      "daytime PoP max 2% (NWS)",
      "visibility: beyond NWS grid",
-     "peak gust NWS 15 / model median 19 mph",
-     "high 56\u00b0F (NWS max temp) vs 52\u00b0F (NWS max temp)",
-     "daytime feels-like 47\u00b0F (NWS gridpoint apparent temp) vs 42\u00b0F"
+     "peak gust NWS 16 / model median 17 mph",
+     "high 55\u00b0F (NWS max temp) vs 52\u00b0F (NWS max temp)",
+     "daytime feels-like 46\u00b0F (NWS gridpoint apparent temp) vs 42\u00b0F"
     ],
     "nws_grid": true,
-    "hi": 56.0,
-    "feels": 46.8
+    "hi": 55.0,
+    "feels": 45.5
    },
    {
     "day": "2027-01-02",
     "label": "SAT 1/2/27",
+    "level": 0,
+    "wfd": [],
+    "fw": [],
+    "short": [],
+    "notes": [],
+    "checks": [
+     "daytime PoP max 40% (NWS)",
+     "visibility: beyond NWS grid",
+     "peak gust NWS 30 / model median 30 mph",
+     "high 59\u00b0F (NWS max temp) vs 55\u00b0F (NWS max temp)",
+     "daytime feels-like 53\u00b0F (NWS gridpoint apparent temp) vs 46\u00b0F"
+    ],
+    "nws_grid": true,
+    "hi": 59.0,
+    "feels": 53.1
+   },
+   {
+    "day": "2027-01-03",
+    "label": "SUN 1/3/27",
     "level": 1,
     "wfd": [],
     "fw": [
-     "Rain chance 53% (daytime peak 6 PM) \u00b7 NWS EAX gridpoint PoP",
-     "PM commute 4\u20137 PM: rain chance up to 53% could slow travel \u00b7 NWS PoP"
+     "Rain chance 71% (daytime peak 12 PM) \u00b7 NWS EAX gridpoint PoP",
+     "AM commute 6\u20139 AM: rain chance up to 61% could slow travel \u00b7 NWS PoP",
+     "PM commute 4\u20137 PM: rain chance up to 71% could slow travel \u00b7 NWS PoP"
     ],
     "short": [
-     "rain 53%",
+     "rain 71%",
+     "AM commute",
      "PM commute"
     ],
     "notes": [],
     "checks": [
-     "daytime PoP max 53% (NWS)",
+     "daytime PoP max 71% (NWS)",
      "visibility: beyond NWS grid",
-     "peak gust NWS 29 / model median 29 mph",
-     "high 59\u00b0F (NWS max temp) vs 56\u00b0F (NWS max temp)",
-     "daytime feels-like 52\u00b0F (NWS gridpoint apparent temp) vs 47\u00b0F"
+     "peak gust NWS 31 / model median 33 mph",
+     "high 56\u00b0F (NWS max temp) vs 59\u00b0F (NWS max temp)",
+     "daytime feels-like 50\u00b0F (NWS gridpoint apparent temp) vs 53\u00b0F"
     ],
     "nws_grid": true,
-    "hi": 59.0,
-    "feels": 51.9
+    "hi": 56.0,
+    "feels": 50.2
    }
   ],
-  "summary": "First Warn: SAT 1/2/27 (rain 53%, PM commute). First Warn Weather Day: none.",
+  "summary": "First Warn: SUN 1/3/27 (rain 71%, AM commute, PM commute). First Warn Weather Day: none.",
   "nws_grid": "EAX/39,60",
   "nws_ok": true
  },
  "disagreements": [
   {
-   "day": "2027-01-01",
+   "day": "2027-01-02",
    "var": "High",
    "unit": "\u00b0F",
-   "spread": 22.5,
-   "score": 22.5,
+   "spread": 21.3,
+   "score": 21.299999999999997,
    "low": "ECMWF IFS",
-   "high": "GFS",
-   "min": 35.0,
-   "max": 57.5
+   "high": "ICON",
+   "min": 41.5,
+   "max": 62.8
   },
   {
    "day": "2027-01-02",
    "var": "Low",
    "unit": "\u00b0F",
-   "spread": 20.8,
-   "score": 20.800000000000004,
+   "spread": 19.8,
+   "score": 19.8,
    "low": "ECMWF IFS",
    "high": "NOAA AI GFS",
-   "min": 33.3,
-   "max": 54.1
+   "min": 29.8,
+   "max": 49.6
   },
   {
-   "day": "2027-01-01",
+   "day": "2027-01-03",
+   "var": "High",
+   "unit": "\u00b0F",
+   "spread": 19.6,
+   "score": 19.6,
+   "low": "ECMWF IFS",
+   "high": "ECMWF AIFS",
+   "min": 42.0,
+   "max": 61.6
+  },
+  {
+   "day": "2027-01-03",
    "var": "Low",
    "unit": "\u00b0F",
-   "spread": 20.1,
-   "score": 20.1,
-   "low": "GEM",
-   "high": "NOAA AI GFS",
-   "min": 25.1,
-   "max": 45.2
-  },
-  {
-   "day": "2026-12-28",
-   "var": "Peak gust",
-   "unit": "mph",
-   "spread": 23.5,
-   "score": 15.66666666666667,
-   "low": "NBM",
+   "spread": 19.3,
+   "score": 19.299999999999997,
+   "low": "ECMWF IFS",
    "high": "GEM",
-   "min": 8.7,
-   "max": 32.2
-  },
-  {
-   "day": "2027-01-02",
-   "var": "High",
-   "unit": "\u00b0F",
-   "spread": 15.3,
-   "score": 15.300000000000004,
-   "low": "ECMWF IFS",
-   "high": "NOAA AI GFS",
-   "min": 46.8,
-   "max": 62.1
+   "min": 37.0,
+   "max": 56.3
   },
   {
    "day": "2026-12-29",
@@ -1715,8 +1694,8 @@
    "score": 15.3,
    "low": "GEM",
    "high": "GFS",
-   "min": 15.8,
-   "max": 31.1
+   "min": 16.3,
+   "max": 31.6
   },
   {
    "day": "2026-12-31",
@@ -1726,44 +1705,55 @@
    "score": 14.600000000000001,
    "low": "GEM",
    "high": "GFS",
-   "min": 22.9,
-   "max": 37.5
+   "min": 22.0,
+   "max": 36.6
   },
   {
-   "day": "2026-12-27",
+   "day": "2026-12-30",
    "var": "Low",
    "unit": "\u00b0F",
-   "spread": 12.0,
-   "score": 12.0,
+   "spread": 14.3,
+   "score": 14.299999999999997,
    "low": "GEM",
-   "high": "HRRR",
-   "min": 19.4,
-   "max": 31.4
+   "high": "GFS",
+   "min": 22.5,
+   "max": 36.8
+  },
+  {
+   "day": "2027-01-01",
+   "var": "Low",
+   "unit": "\u00b0F",
+   "spread": 14.0,
+   "score": 13.999999999999996,
+   "low": "ECMWF IFS",
+   "high": "GFS",
+   "min": 29.3,
+   "max": 43.3
   }
  ],
  "stories": [
   {
-   "h": "Frost/freeze risk Saturday night/morning",
+   "h": "Frost/freeze risk Sunday night/morning",
    "why": "Protect tender plants, pets and outdoor pipes; growing-season implications.",
-   "say": "Freeze: median low \u226432\u00b0F in St. Joseph Frost possible: median low 33-34\u00b0F in Kansas City (KCI), Lawrence, Chillicothe. Cover plants, bring pets in.",
-   "conf": "High"
+   "say": "Freeze: median low \u226432\u00b0F in Kansas City (KCI), St. Joseph, Lawrence, Chillicothe, Sedalia, Clinton, Butler, Olathe, Lee's Summit. Cover plants, bring pets in.",
+   "conf": "Low"
   },
   {
-   "h": "Windy Saturday: gusts near 31 mph",
+   "h": "Windy Sunday: gusts near 39 mph",
    "why": "Secure outdoor decorations and trash bins; tough for high-profile vehicles; fire spread risk if dry.",
-   "say": "Models range 26-34 mph for peak gusts at KC.",
+   "say": "Models range 31-48 mph for peak gusts at KC.",
+   "conf": "Low"
+  },
+  {
+   "h": "Best rain chance: Sunday",
+   "why": "Commute, outdoor events and lawn/farm needs.",
+   "say": "Model-median rain ~0.50\" at KC (range 0.40-0.60\").",
    "conf": "High"
   },
   {
-   "h": "Mostly dry stretch: 8 of the next 8 days",
-   "why": "Good for outdoor plans, harvest; watch fire danger and lawns.",
-   "say": "Little or no rain in most models.",
-   "conf": "Medium"
-  },
-  {
-   "h": "Forecast uncertainty: Friday high",
+   "h": "Forecast uncertainty: Saturday high",
    "why": "Being upfront that forecasts change builds trust.",
-   "say": "Models range 35.0-57.5 \u00b0F (ECMWF IFS lowest, GFS highest). Expect updates.",
+   "say": "Models range 41.5-62.8 \u00b0F (ECMWF IFS lowest, ICON highest). Expect updates.",
    "conf": "Low"
   }
  ],
@@ -1771,77 +1761,54 @@
   "1": {
    "rank": 0,
    "name": "None",
-   "valid": "202612262000"
+   "valid": "202612271200"
   },
   "2": {
    "rank": 0,
    "name": "None",
-   "valid": "202612271200"
+   "valid": "202612281200"
   },
   "3": {
    "rank": 0,
    "name": "None",
-   "valid": "202612281200"
+   "valid": "202612291200"
   }
  },
  "rrfs_severe_kc": {
-  "run": "2026-12-26 18 UTC",
+  "run": "2026-12-27 06 UTC",
   "days": {
-   "2026-12-26": {
-    "hours": 12,
-    "sbcape": 0,
-    "mlcape": 0,
-    "shear06_kt": 39,
-    "srh3": 92
-   },
    "2026-12-27": {
     "hours": 24,
     "sbcape": 0,
     "mlcape": 0,
-    "shear06_kt": 68,
-    "srh3": 96
+    "shear06_kt": 58,
+    "srh3": 110
    },
    "2026-12-28": {
     "hours": 24,
-    "sbcape": 0,
-    "mlcape": 0,
-    "shear06_kt": 47,
-    "srh3": 168
+    "sbcape": 6,
+    "mlcape": 2,
+    "shear06_kt": 48,
+    "srh3": 197
    },
    "2026-12-29": {
     "hours": 24,
     "sbcape": 0,
     "mlcape": 0,
-    "shear06_kt": 73,
-    "srh3": 192
+    "shear06_kt": 77,
+    "srh3": 201
    },
    "2026-12-30": {
-    "hours": 1,
+    "hours": 13,
     "sbcape": 0,
     "mlcape": 0,
     "shear06_kt": 44,
-    "srh3": 165
+    "srh3": 259
    }
   }
  },
  "precip": {
   "blocks": [
-   [
-    "2026-12-26T15:00",
-    3
-   ],
-   [
-    "2026-12-26T18:00",
-    3
-   ],
-   [
-    "2026-12-26T21:00",
-    3
-   ],
-   [
-    "2026-12-27T00:00",
-    3
-   ],
    [
     "2026-12-27T03:00",
     3
@@ -1936,7 +1903,19 @@
    ],
    [
     "2026-12-30T00:00",
-    12
+    3
+   ],
+   [
+    "2026-12-30T03:00",
+    3
+   ],
+   [
+    "2026-12-30T06:00",
+    3
+   ],
+   [
+    "2026-12-30T09:00",
+    3
    ],
    [
     "2026-12-30T12:00",
@@ -1965,6 +1944,10 @@
    [
     "2027-01-02T12:00",
     12
+   ],
+   [
+    "2027-01-03T00:00",
+    12
    ]
   ],
   "rows": [
@@ -1972,21 +1955,75 @@
     "name": "ECMWF IFS",
     "cells": [
      {
-      "amt": 0.01,
+      "amt": 0,
       "pop": null,
-      "type": "rain",
+      "type": "dry",
       "fb": false
      },
      {
-      "amt": 0.03,
+      "amt": 0,
       "pop": null,
-      "type": "rain",
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
       "fb": false
      },
      {
       "amt": 0.01,
       "pop": null,
-      "type": "rain",
+      "type": "mix",
+      "fb": false
+     },
+     {
+      "amt": 0.01,
+      "pop": null,
+      "type": "mix",
       "fb": false
      },
      {
@@ -2050,24 +2087,6 @@
       "fb": false
      },
      {
-      "amt": 0.01,
-      "pop": null,
-      "type": "mix",
-      "fb": false
-     },
-     {
-      "amt": 0.02,
-      "pop": null,
-      "type": "mix",
-      "fb": false
-     },
-     {
-      "amt": 0.01,
-      "pop": null,
-      "type": "mix",
-      "fb": false
-     },
-     {
       "amt": 0,
       "pop": null,
       "type": "dry",
@@ -2122,7 +2141,7 @@
       "fb": false
      },
      {
-      "amt": 0,
+      "amt": 0.0,
       "pop": null,
       "type": "dry",
       "fb": false
@@ -2140,45 +2159,9 @@
       "fb": false
      },
      {
-      "amt": 0,
+      "amt": 0.43,
       "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
+      "type": "rain",
       "fb": false
      }
     ]
@@ -2187,6 +2170,66 @@
     "name": "ECMWF AIFS",
     "cells": [
      {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0.01,
+      "pop": null,
+      "type": "rain",
+      "fb": false
+     },
+     {
       "amt": 0.01,
       "pop": null,
       "type": "rain",
@@ -2265,24 +2308,6 @@
       "fb": false
      },
      {
-      "amt": 0.01,
-      "pop": null,
-      "type": "rain",
-      "fb": false
-     },
-     {
-      "amt": 0.01,
-      "pop": null,
-      "type": "rain",
-      "fb": false
-     },
-     {
-      "amt": 0.0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
       "amt": 0,
       "pop": null,
       "type": "dry",
@@ -2334,54 +2359,6 @@
       "amt": 0,
       "pop": null,
       "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.01,
-      "pop": null,
-      "type": "rain",
-      "fb": false
-     },
-     {
-      "amt": 0.01,
-      "pop": null,
-      "type": "rain",
       "fb": false
      },
      {
@@ -2392,6 +2369,12 @@
      },
      {
       "amt": 0.02,
+      "pop": null,
+      "type": "rain",
+      "fb": false
+     },
+     {
+      "amt": 0.35,
       "pop": null,
       "type": "rain",
       "fb": false
@@ -2408,205 +2391,205 @@
       "fb": false
      },
      {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
       "amt": 0.0,
       "pop": null,
       "type": "dry",
       "fb": false
      },
      {
-      "amt": 0.01,
-      "pop": null,
-      "type": "rain",
-      "fb": false
-     },
-     {
       "amt": 0,
       "pop": null,
       "type": "dry",
       "fb": false
      },
      {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.01,
+      "amt": 0.23,
       "pop": null,
       "type": "rain",
       "fb": false
@@ -2617,30 +2600,6 @@
     "name": "NOAA AI GFS",
     "cells": [
      {
-      "amt": 0.0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
       "amt": 0,
       "pop": null,
       "type": "dry",
@@ -2690,12 +2649,6 @@
      },
      {
       "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.0,
       "pop": null,
       "type": "dry",
       "fb": false
@@ -2710,6 +2663,132 @@
       "amt": 0.01,
       "pop": null,
       "type": "rain",
+      "fb": false
+     },
+     {
+      "amt": 0.0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0.0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0.0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
       "fb": false
      },
      {
@@ -2719,109 +2798,13 @@
       "fb": false
      },
      {
-      "amt": 0.01,
-      "pop": null,
-      "type": "mix",
-      "fb": false
-     },
-     {
-      "amt": 0.01,
-      "pop": null,
-      "type": "mix",
-      "fb": false
-     },
-     {
-      "amt": 0.0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
       "amt": 0.05,
+      "pop": null,
+      "type": "rain",
+      "fb": false
+     },
+     {
+      "amt": 0.46,
       "pop": null,
       "type": "rain",
       "fb": false
@@ -2844,7 +2827,7 @@
       "fb": false
      },
      {
-      "amt": 0.0,
+      "amt": 0,
       "pop": null,
       "type": "dry",
       "fb": false
@@ -2947,14 +2930,80 @@
     "name": "ICON",
     "cells": [
      {
-      "amt": 0.02,
-      "pop": 40,
-      "type": "rain",
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 5,
+      "type": "dry",
       "fb": false
      },
      {
       "amt": 0.02,
-      "pop": 70,
+      "pop": 8,
       "type": "rain",
       "fb": false
      },
@@ -2966,91 +3015,7 @@
      },
      {
       "amt": 0,
-      "pop": 0,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 0,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 0,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 0,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 0,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 0,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 0,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 0,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 0,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 0,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 2,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.0,
-      "pop": 8,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 10,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 13,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": 13,
+      "pop": 5,
       "type": "dry",
       "fb": false
      },
@@ -3062,13 +3027,25 @@
      },
      {
       "amt": 0,
-      "pop": 3,
+      "pop": 0,
       "type": "dry",
       "fb": false
      },
      {
       "amt": 0,
-      "pop": 1,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 0,
       "type": "dry",
       "fb": false
      },
@@ -3122,12 +3099,6 @@
      },
      {
       "amt": 0,
-      "pop": 2,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
       "pop": 0,
       "type": "dry",
       "fb": false
@@ -3146,13 +3117,25 @@
      },
      {
       "amt": 0,
-      "pop": 1,
+      "pop": 0,
       "type": "dry",
       "fb": false
      },
      {
       "amt": 0,
-      "pop": 3,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 24,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": 55,
       "type": "dry",
       "fb": false
      }
@@ -3168,207 +3151,207 @@
       "fb": false
      },
      {
-      "amt": 0.01,
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0.07,
       "pop": null,
       "type": "rain",
       "fb": false
      },
      {
-      "amt": 0.02,
+      "amt": 0.22,
       "pop": null,
-      "type": "rain",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.04,
-      "pop": null,
-      "type": "rain",
+      "type": "mix",
       "fb": false
      }
     ]
@@ -3377,213 +3360,213 @@
     "name": "GEM",
     "cells": [
      {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0,
+      "pop": null,
+      "type": "dry",
+      "fb": false
+     },
+     {
       "amt": 0.01,
       "pop": null,
       "type": "rain",
       "fb": false
      },
      {
-      "amt": 0.03,
-      "pop": null,
-      "type": "rain",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0,
-      "pop": null,
-      "type": "dry",
-      "fb": false
-     },
-     {
       "amt": 0.01,
       "pop": null,
       "type": "rain",
       "fb": false
      },
      {
-      "amt": 0.0,
+      "amt": 0.07,
       "pop": null,
-      "type": "dry",
+      "type": "rain",
       "fb": false
      }
     ]
@@ -3598,9 +3581,9 @@
       "fb": false
      },
      {
-      "amt": 0.01,
+      "amt": 0,
       "pop": null,
-      "type": "rain",
+      "type": "dry",
       "fb": false
      },
      {
@@ -3768,25 +3751,7 @@
     "cells": [
      {
       "amt": 0.0,
-      "pop": 12,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.01,
-      "pop": 45,
-      "type": "rain",
-      "fb": false
-     },
-     {
-      "amt": 0.01,
-      "pop": 22,
-      "type": "mix",
-      "fb": false
-     },
-     {
-      "amt": 0.0,
-      "pop": 4,
+      "pop": 0,
       "type": "dry",
       "fb": false
      },
@@ -3858,13 +3823,7 @@
      },
      {
       "amt": 0.0,
-      "pop": 19,
-      "type": "dry",
-      "fb": false
-     },
-     {
-      "amt": 0.0,
-      "pop": 19,
+      "pop": 0,
       "type": "dry",
       "fb": false
      },
@@ -3925,6 +3884,30 @@
      {
       "amt": 0.0,
       "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0.0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0.0,
+      "pop": 0,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0.0,
+      "pop": 1,
+      "type": "dry",
+      "fb": false
+     },
+     {
+      "amt": 0.0,
+      "pop": 1,
       "type": "dry",
       "fb": false
      },
@@ -3960,19 +3943,19 @@
      },
      {
       "amt": 0.0,
-      "pop": 1,
+      "pop": 13,
       "type": "dry",
       "fb": false
      },
      {
-      "amt": 0.0,
-      "pop": 17,
-      "type": "dry",
+      "amt": 0.09,
+      "pop": 40,
+      "type": "rain",
       "fb": false
      },
      {
-      "amt": 0.05,
-      "pop": 53,
+      "amt": 0.23,
+      "pop": 61,
       "type": "rain",
       "fb": false
      }
@@ -3981,59 +3964,59 @@
    }
   ],
   "days": [
-   "2026-12-26",
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
    "2026-12-30",
    "2026-12-31",
    "2027-01-01",
-   "2027-01-02"
+   "2027-01-02",
+   "2027-01-03"
   ],
   "totals": {
    "Kansas City (KCI)": {
     "ECMWF IFS": [
-     null,
-     0.0,
-     0.04,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "ECMWF AIFS": [
-     null,
      0.0,
      0.02,
      0,
      0,
      0,
+     0.0,
+     0,
+     0.57
+    ],
+    "ECMWF AIFS": [
      0.01,
-     0.02
+     0.05,
+     0,
+     0,
+     0,
+     0,
+     0.02,
+     0.37
     ],
     "GFS": [
-     null,
+     0,
+     0,
+     0,
+     0,
+     0,
      0,
      0.0,
-     0,
-     0,
-     0,
-     0,
-     0.01
+     0.61
     ],
     "NOAA AI GFS": [
-     0.01,
      0.0,
-     0.06,
-     0.0,
+     0.02,
      0,
      0,
      0,
-     0.05
+     0,
+     0.07,
+     0.57
     ],
     "HRRR": [
-     null,
+     0,
      0,
      0,
      null,
@@ -4043,9 +4026,9 @@
      null
     ],
     "ICON": [
-     0.04,
      0,
-     0.0,
+     0.02,
+     0,
      0,
      0,
      0,
@@ -4053,89 +4036,89 @@
      0
     ],
     "NBM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.04
+     0.07,
+     0.39
     ],
     "GEM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.02
+     0.02,
+     0.39
     ],
     "RRFS": [
+     0,
+     0,
+     0,
+     0,
      null,
-     0,
-     0,
-     0,
-     0,
      null,
      null,
      null
     ],
     "NWS QPF": [
-     null,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.05
+     0.09,
+     0.39
     ]
    },
    "St. Joseph": {
     "ECMWF IFS": [
-     null,
      0,
-     0.02,
-     0,
+     0.03,
      0,
      0,
      0,
-     0.01
+     0,
+     0,
+     0.57
     ],
     "ECMWF AIFS": [
-     null,
-     0.0,
-     0.02,
+     0.01,
+     0.05,
+     0,
+     0,
+     0,
+     0,
+     0.03,
+     0.36
+    ],
+    "GFS": [
+     0,
+     0,
+     0,
      0,
      0,
      0,
      0.01,
-     0.03
-    ],
-    "GFS": [
-     null,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.01
+     0.47
     ],
     "NOAA AI GFS": [
+     0.0,
      0.02,
-     0.0,
+     0,
+     0,
+     0,
+     0,
      0.06,
-     0.0,
-     0,
-     0,
-     0,
-     0.04
+     0.51
     ],
     "HRRR": [
-     null,
+     0,
      0,
      0,
      null,
@@ -4145,99 +4128,99 @@
      null
     ],
     "ICON": [
-     0.02,
      0,
-     0.02,
-     0,
+     0.07,
      0,
      0,
      0,
-     0
+     0,
+     0.01,
+     0.01
     ],
     "NBM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.04
+     0.05,
+     0.38
     ],
     "GEM": [
-     null,
+     0,
+     0.01,
      0,
      0,
      0,
      0,
-     0,
-     0,
-     0.02
+     0.02,
+     0.38
     ],
     "RRFS": [
+     0,
+     0,
+     0,
+     0,
      null,
-     0,
-     0,
-     0,
-     0,
      null,
      null,
      null
     ],
     "NWS QPF": [
-     null,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.05
+     0.08,
+     0.38
     ]
    },
    "Lawrence": {
     "ECMWF IFS": [
-     null,
-     0,
+     0.0,
      0.01,
      0,
      0,
      0,
      0,
-     0.01
+     0,
+     0.39
     ],
     "ECMWF AIFS": [
-     null,
-     0.0,
      0.01,
+     0.03,
      0,
      0,
      0,
-     0.01,
-     0.03
+     0,
+     0.04,
+     0.32
     ],
     "GFS": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.06
+     0.01,
+     0.83
     ],
     "NOAA AI GFS": [
-     0.02,
      0.0,
-     0.04,
+     0.01,
      0,
      0,
      0,
      0,
-     0.05
+     0.08,
+     0.49
     ],
     "HRRR": [
-     null,
+     0,
      0,
      0,
      null,
@@ -4247,99 +4230,99 @@
      null
     ],
     "ICON": [
-     0.06,
      0,
      0,
      0,
      0,
      0,
      0,
-     0
+     0,
+     0.02
     ],
     "NBM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.08
+     0.12,
+     0.37
     ],
     "GEM": [
-     null,
      0,
      0,
      0,
      0,
      0,
-     0,
-     0.04
+     0.0,
+     0.02,
+     0.27
     ],
     "RRFS": [
+     0,
+     0,
+     0,
+     0,
      null,
-     0,
-     0,
-     0,
-     0,
      null,
      null,
      null
     ],
     "NWS QPF": [
-     null,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.09
+     0.14,
+     0.4
     ]
    },
    "Chillicothe": {
     "ECMWF IFS": [
-     null,
      0.01,
-     0.03,
+     0.07,
      0,
      0,
      0,
-     0.0,
-     0
+     0,
+     0,
+     0.89
     ],
     "ECMWF AIFS": [
-     null,
-     0.0,
-     0.04,
-     0,
-     0,
-     0,
      0.01,
-     0.02
+     0.05,
+     0.0,
+     0,
+     0,
+     0,
+     0.02,
+     0.53
     ],
     "GFS": [
-     null,
-     0,
-     0.01,
      0,
      0,
      0,
      0,
-     0.0
+     0,
+     0,
+     0.0,
+     0.3
     ],
     "NOAA AI GFS": [
-     0.01,
      0.0,
      0.03,
-     0.0,
      0,
      0,
      0,
-     0.03
+     0,
+     0.04,
+     0.64
     ],
     "HRRR": [
-     null,
+     0,
      0,
      0,
      null,
@@ -4349,99 +4332,99 @@
      null
     ],
     "ICON": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      0.01,
-     0,
-     0.06,
-     0,
-     0,
-     0,
-     0,
      0
     ],
     "NBM": [
-     null,
+     0,
+     0.11,
      0,
      0,
      0,
      0,
-     0,
-     0,
-     0.01
+     0.05,
+     0.45
     ],
     "GEM": [
-     null,
      0,
-     0.01,
-     0.01,
-     0,
-     0,
-     0,
-     0
-    ],
-    "RRFS": [
-     null,
      0,
      0.0,
      0,
      0,
+     0,
+     0.02,
+     0.46
+    ],
+    "RRFS": [
+     0,
+     0,
+     0,
+     0,
+     null,
      null,
      null,
      null
     ],
     "NWS QPF": [
-     null,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.01
+     0.07,
+     0.4
     ]
    },
    "Sedalia": {
     "ECMWF IFS": [
-     null,
+     0,
+     0.06,
      0,
      0,
      0,
      0,
      0,
-     0.01,
-     0
+     1.18
     ],
     "ECMWF AIFS": [
-     null,
+     0,
+     0.06,
      0.0,
-     0.01,
      0,
      0,
      0,
      0.01,
-     0.01
+     0.49
     ],
     "GFS": [
-     null,
+     0,
+     0,
+     0,
+     0,
+     0,
      0,
      0.0,
-     0,
-     0,
-     0,
-     0,
-     0
+     0.11
     ],
     "NOAA AI GFS": [
      0,
+     0.03,
+     0.0,
      0,
-     0.05,
+     0,
+     0,
      0.01,
-     0,
-     0,
-     0,
-     0
+     0.67
     ],
     "HRRR": [
-     null,
+     0,
      0,
      0,
      null,
@@ -4453,7 +4436,7 @@
     "ICON": [
      0,
      0,
-     0.0,
+     0,
      0,
      0,
      0,
@@ -4461,89 +4444,89 @@
      0
     ],
     "NBM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.01
+     0.06,
+     0.51
     ],
     "GEM": [
-     null,
-     0.0,
      0,
      0,
      0,
      0,
      0,
-     0
+     0,
+     0.01,
+     0.19
     ],
     "RRFS": [
+     0,
+     0,
+     0,
+     0,
      null,
-     0,
-     0,
-     0,
-     0,
      null,
      null,
      null
     ],
     "NWS QPF": [
-     null,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.02
+     0.08,
+     0.47
     ]
    },
    "Clinton": {
     "ECMWF IFS": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0
+     0,
+     0.85
     ],
     "ECMWF AIFS": [
-     null,
+     0,
+     0.04,
      0.0,
-     0.01,
      0,
      0,
      0,
-     0.01,
-     0.02
+     0.02,
+     0.43
     ],
     "GFS": [
-     null,
      0,
      0,
      0,
-     0.0,
      0,
      0,
-     0.0
+     0,
+     0.01,
+     0.49
     ],
     "NOAA AI GFS": [
      0,
-     0,
-     0.06,
      0.01,
      0,
      0,
      0,
-     0.01
+     0,
+     0.02,
+     0.8
     ],
     "HRRR": [
-     null,
+     0,
      0,
      0,
      null,
@@ -4560,92 +4543,92 @@
      0,
      0,
      0,
-     0.01
+     0
     ],
     "NBM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.04
+     0.07,
+     0.5
     ],
     "GEM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.01
+     0.01,
+     0.31
     ],
     "RRFS": [
+     0,
+     0,
+     0,
+     0,
      null,
-     0,
-     0,
-     0,
-     0,
      null,
      null,
      null
     ],
     "NWS QPF": [
-     null,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.05
+     0.09,
+     0.46
     ]
    },
    "Butler": {
     "ECMWF IFS": [
-     null,
-     0.0,
      0,
      0,
      0,
      0,
      0,
-     0
+     0,
+     0,
+     0.75
     ],
     "ECMWF AIFS": [
-     null,
-     0.0,
+     0,
+     0.02,
      0,
      0,
      0,
      0,
-     0.01,
-     0.02
+     0.02,
+     0.39
     ],
     "GFS": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.01
+     0.01,
+     0.61
     ],
     "NOAA AI GFS": [
+     0,
      0.01,
      0,
-     0.05,
-     0.0,
      0,
      0,
      0,
-     0.02
+     0.04,
+     0.79
     ],
     "HRRR": [
-     null,
+     0,
      0,
      0,
      null,
@@ -4665,89 +4648,89 @@
      0
     ],
     "NBM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.05
+     0.13,
+     0.5
     ],
     "GEM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.02
+     0.01,
+     0.41
     ],
     "RRFS": [
+     0,
+     0,
+     0,
+     0,
      null,
-     0,
-     0,
-     0,
-     0,
      null,
      null,
      null
     ],
     "NWS QPF": [
-     null,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.06
+     0.12,
+     0.48
     ]
    },
    "Olathe": {
     "ECMWF IFS": [
-     null,
+     0.0,
      0.01,
-     0.01,
      0,
      0,
      0,
      0,
-     0.01
+     0,
+     0.47
     ],
     "ECMWF AIFS": [
-     null,
-     0.0,
      0.01,
+     0.04,
      0,
      0,
      0,
-     0.01,
-     0.02
+     0,
+     0.03,
+     0.35
     ],
     "GFS": [
-     null,
-     0,
-     0.0,
      0,
      0,
      0,
      0,
-     0.01
+     0,
+     0,
+     0.01,
+     0.7
     ],
     "NOAA AI GFS": [
-     0.01,
      0.0,
+     0.02,
+     0,
+     0,
+     0,
+     0,
      0.06,
-     0.0,
-     0,
-     0,
-     0.01,
-     0.05
+     0.59
     ],
     "HRRR": [
-     null,
+     0,
      0,
      0,
      null,
@@ -4757,9 +4740,9 @@
      null
     ],
     "ICON": [
-     0.04,
      0,
-     0.0,
+     0,
+     0,
      0,
      0,
      0,
@@ -4767,89 +4750,89 @@
      0
     ],
     "NBM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.06
+     0.12,
+     0.42
     ],
     "GEM": [
-     null,
      0,
      0,
      0,
      0,
      0,
-     0,
-     0.02
+     0.0,
+     0.02,
+     0.33
     ],
     "RRFS": [
+     0,
+     0,
+     0,
+     0,
      null,
-     0,
-     0,
-     0,
-     0,
      null,
      null,
      null
     ],
     "NWS QPF": [
-     null,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.07
+     0.11,
+     0.4
     ]
    },
    "Lee's Summit": {
     "ECMWF IFS": [
-     null,
      0.01,
-     0.01,
+     0.0,
      0,
      0,
      0,
+     0.0,
      0,
-     0
+     0.71
     ],
     "ECMWF AIFS": [
-     null,
      0.0,
-     0.01,
+     0.05,
      0,
      0,
      0,
-     0.01,
-     0.02
+     0,
+     0.02,
+     0.4
     ],
     "GFS": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.01
+     0.01,
+     0.61
     ],
     "NOAA AI GFS": [
-     0.01,
      0.0,
-     0.07,
-     0.0,
+     0.02,
      0,
      0,
-     0.01,
-     0.04
+     0,
+     0,
+     0.06,
+     0.63
     ],
     "HRRR": [
-     null,
+     0,
      0,
      0,
      null,
@@ -4859,9 +4842,9 @@
      null
     ],
     "ICON": [
-     0.02,
      0,
-     0.01,
+     0,
+     0,
      0,
      0,
      0,
@@ -4869,44 +4852,44 @@
      0
     ],
     "NBM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.04
+     0.1,
+     0.47
     ],
     "GEM": [
-     null,
      0,
      0,
      0,
      0,
      0,
      0,
-     0.02
+     0.02,
+     0.47
     ],
     "RRFS": [
+     0,
+     0,
+     0,
+     0,
      null,
-     0,
-     0,
-     0,
-     0,
      null,
      null,
      null
     ],
     "NWS QPF": [
-     null,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
      0.0,
-     0.05
+     0.09,
+     0.44
     ]
    }
   },
@@ -4915,7 +4898,7 @@
     "HRRR": [
      null,
      null,
-     "run ends 12:00 CT",
+     "run ends 00:00 CT",
      null,
      null,
      null,
@@ -4930,14 +4913,14 @@
      null,
      null,
      null,
-     "run ends 18:00 CT"
+     "run ends 06:00 CT"
     ],
     "RRFS": [
      null,
      null,
      null,
+     "run ends 12:00 CT",
      null,
-     "run ends 00:00 CT",
      null,
      null,
      null
@@ -4947,7 +4930,7 @@
     "HRRR": [
      null,
      null,
-     "run ends 12:00 CT",
+     "run ends 00:00 CT",
      null,
      null,
      null,
@@ -4962,14 +4945,14 @@
      null,
      null,
      null,
-     "run ends 18:00 CT"
+     "run ends 06:00 CT"
     ],
     "RRFS": [
      null,
      null,
      null,
+     "run ends 12:00 CT",
      null,
-     "run ends 00:00 CT",
      null,
      null,
      null
@@ -4979,7 +4962,7 @@
     "HRRR": [
      null,
      null,
-     "run ends 12:00 CT",
+     "run ends 00:00 CT",
      null,
      null,
      null,
@@ -4994,14 +4977,14 @@
      null,
      null,
      null,
-     "run ends 18:00 CT"
+     "run ends 06:00 CT"
     ],
     "RRFS": [
      null,
      null,
      null,
+     "run ends 12:00 CT",
      null,
-     "run ends 00:00 CT",
      null,
      null,
      null
@@ -5011,7 +4994,7 @@
     "HRRR": [
      null,
      null,
-     "run ends 12:00 CT",
+     "run ends 00:00 CT",
      null,
      null,
      null,
@@ -5026,14 +5009,14 @@
      null,
      null,
      null,
-     "run ends 18:00 CT"
+     "run ends 06:00 CT"
     ],
     "RRFS": [
      null,
      null,
      null,
+     "run ends 12:00 CT",
      null,
-     "run ends 00:00 CT",
      null,
      null,
      null
@@ -5043,7 +5026,7 @@
     "HRRR": [
      null,
      null,
-     "run ends 12:00 CT",
+     "run ends 00:00 CT",
      null,
      null,
      null,
@@ -5058,14 +5041,14 @@
      null,
      null,
      null,
-     "run ends 18:00 CT"
+     "run ends 06:00 CT"
     ],
     "RRFS": [
      null,
      null,
      null,
+     "run ends 12:00 CT",
      null,
-     "run ends 00:00 CT",
      null,
      null,
      null
@@ -5075,7 +5058,7 @@
     "HRRR": [
      null,
      null,
-     "run ends 12:00 CT",
+     "run ends 00:00 CT",
      null,
      null,
      null,
@@ -5090,14 +5073,14 @@
      null,
      null,
      null,
-     "run ends 18:00 CT"
+     "run ends 06:00 CT"
     ],
     "RRFS": [
      null,
      null,
      null,
+     "run ends 12:00 CT",
      null,
-     "run ends 00:00 CT",
      null,
      null,
      null
@@ -5107,7 +5090,7 @@
     "HRRR": [
      null,
      null,
-     "run ends 12:00 CT",
+     "run ends 00:00 CT",
      null,
      null,
      null,
@@ -5122,14 +5105,14 @@
      null,
      null,
      null,
-     "run ends 18:00 CT"
+     "run ends 06:00 CT"
     ],
     "RRFS": [
      null,
      null,
      null,
+     "run ends 12:00 CT",
      null,
-     "run ends 00:00 CT",
      null,
      null,
      null
@@ -5139,7 +5122,7 @@
     "HRRR": [
      null,
      null,
-     "run ends 12:00 CT",
+     "run ends 00:00 CT",
      null,
      null,
      null,
@@ -5154,14 +5137,14 @@
      null,
      null,
      null,
-     "run ends 18:00 CT"
+     "run ends 06:00 CT"
     ],
     "RRFS": [
      null,
      null,
      null,
+     "run ends 12:00 CT",
      null,
-     "run ends 00:00 CT",
      null,
      null,
      null
@@ -5171,7 +5154,7 @@
     "HRRR": [
      null,
      null,
-     "run ends 12:00 CT",
+     "run ends 00:00 CT",
      null,
      null,
      null,
@@ -5186,49 +5169,39 @@
      null,
      null,
      null,
-     "run ends 18:00 CT"
+     "run ends 06:00 CT"
     ],
     "RRFS": [
      null,
      null,
      null,
+     "run ends 12:00 CT",
      null,
-     "run ends 00:00 CT",
      null,
      null,
      null
     ]
    }
   },
-  "summary": "Most guidance (9/10) brings precip in around Sat night; dry until then. 7-day totals range 0.00\u20130.10\"."
+  "summary": "Most guidance (8/10) brings precip in around Sat night; dry until then; ECMWF IFS, ECMWF AIFS, NOAA AI GFS, ICON faster. 7-day totals range 0.00\u20130.54\"."
  },
  "nws": {
   "alerts": [],
   "forecasts": {
    "Kansas City (KCI)": [
     {
-     "name": "This Afternoon",
-     "temp": 46,
-     "short": "Mostly Cloudy",
-     "wind": "10 mph N",
-     "pop": 12,
-     "start": "2026-12-26T16:00:00-06:00",
-     "end": "2026-12-26T18:00:00-06:00",
-     "day": true
-    },
-    {
-     "name": "Tonight",
+     "name": "Overnight",
      "temp": 26,
-     "short": "Chance Rain And Snow Showers then Mostly Cloudy",
-     "wind": "5 to 10 mph NNW",
-     "pop": 45,
-     "start": "2026-12-26T18:00:00-06:00",
+     "short": "Mostly Clear",
+     "wind": "5 mph NNW",
+     "pop": 1,
+     "start": "2026-12-27T01:00:00-06:00",
      "end": "2026-12-27T06:00:00-06:00",
      "day": false
     },
     {
      "name": "Sunday",
-     "temp": 45,
+     "temp": 46,
      "short": "Sunny",
      "wind": "0 to 5 mph W",
      "pop": 0,
@@ -5240,7 +5213,7 @@
      "name": "Sunday Night",
      "temp": 32,
      "short": "Mostly Cloudy",
-     "wind": "5 mph SSE",
+     "wind": "5 mph S",
      "pop": 1,
      "start": "2026-12-27T18:00:00-06:00",
      "end": "2026-12-28T06:00:00-06:00",
@@ -5248,10 +5221,10 @@
     },
     {
      "name": "Monday",
-     "temp": 44,
-     "short": "Mostly Cloudy then Slight Chance Rain And Snow",
-     "wind": "5 mph SW",
-     "pop": 19,
+     "temp": 46,
+     "short": "Mostly Sunny",
+     "wind": "5 to 10 mph WSW",
+     "pop": 1,
      "start": "2026-12-28T06:00:00-06:00",
      "end": "2026-12-28T18:00:00-06:00",
      "day": true
@@ -5259,8 +5232,8 @@
     {
      "name": "Monday Night",
      "temp": 27,
-     "short": "Partly Cloudy",
-     "wind": "0 to 5 mph NW",
+     "short": "Mostly Clear",
+     "wind": "0 to 5 mph WNW",
      "pop": 1,
      "start": "2026-12-28T18:00:00-06:00",
      "end": "2026-12-29T06:00:00-06:00",
@@ -5270,7 +5243,7 @@
      "name": "Tuesday",
      "temp": 46,
      "short": "Sunny",
-     "wind": "0 to 5 mph SW",
+     "wind": "0 to 5 mph SSW",
      "pop": 0,
      "start": "2026-12-29T06:00:00-06:00",
      "end": "2026-12-29T18:00:00-06:00",
@@ -5278,9 +5251,9 @@
     },
     {
      "name": "Tuesday Night",
-     "temp": 33,
+     "temp": 32,
      "short": "Partly Cloudy",
-     "wind": "5 to 10 mph SSE",
+     "wind": "5 to 10 mph SE",
      "pop": 0,
      "start": "2026-12-29T18:00:00-06:00",
      "end": "2026-12-30T06:00:00-06:00",
@@ -5288,10 +5261,10 @@
     },
     {
      "name": "Wednesday",
-     "temp": 51,
+     "temp": 50,
      "short": "Mostly Sunny",
-     "wind": "10 to 15 mph S",
-     "pop": 0,
+     "wind": "5 to 10 mph SSE",
+     "pop": 1,
      "start": "2026-12-30T06:00:00-06:00",
      "end": "2026-12-30T18:00:00-06:00",
      "day": true
@@ -5299,7 +5272,7 @@
     {
      "name": "Wednesday Night",
      "temp": 33,
-     "short": "Mostly Clear",
+     "short": "Partly Cloudy",
      "wind": "5 mph S",
      "pop": 0,
      "start": "2026-12-30T18:00:00-06:00",
@@ -5309,7 +5282,7 @@
     {
      "name": "Thursday",
      "temp": 52,
-     "short": "Mostly Sunny",
+     "short": "Sunny",
      "wind": "5 mph S",
      "pop": 0,
      "start": "2026-12-31T06:00:00-06:00",
@@ -5318,62 +5291,62 @@
     },
     {
      "name": "Thursday Night",
-     "temp": 39,
+     "temp": 36,
      "short": "Partly Cloudy",
-     "wind": "5 mph SE",
-     "pop": 1,
+     "wind": "5 mph ESE",
+     "pop": 0,
      "start": "2026-12-31T18:00:00-06:00",
      "end": "2027-01-01T06:00:00-06:00",
      "day": false
     },
     {
      "name": "New Year's Day",
-     "temp": 56,
+     "temp": 55,
      "short": "Mostly Sunny",
      "wind": "5 to 10 mph SE",
-     "pop": 2,
+     "pop": 0,
      "start": "2027-01-01T06:00:00-06:00",
      "end": "2027-01-01T18:00:00-06:00",
      "day": true
     },
     {
      "name": "Friday Night",
-     "temp": 46,
+     "temp": 44,
      "short": "Partly Cloudy",
-     "wind": "10 mph ESE",
-     "pop": 6,
+     "wind": "10 to 15 mph ESE",
+     "pop": 5,
      "start": "2027-01-01T18:00:00-06:00",
      "end": "2027-01-02T06:00:00-06:00",
      "day": false
+    },
+    {
+     "name": "Saturday",
+     "temp": 59,
+     "short": "Partly Sunny then Slight Chance Light Rain",
+     "wind": "15 mph SE",
+     "pop": 22,
+     "start": "2027-01-02T06:00:00-06:00",
+     "end": "2027-01-02T18:00:00-06:00",
+     "day": true
     }
    ],
    "St. Joseph": [
     {
-     "name": "This Afternoon",
-     "temp": 43,
-     "short": "Chance Light Rain",
-     "wind": "5 to 10 mph NNW",
-     "pop": 43,
-     "start": "2026-12-26T14:00:00-06:00",
-     "end": "2026-12-26T18:00:00-06:00",
-     "day": true
-    },
-    {
-     "name": "Tonight",
+     "name": "Overnight",
      "temp": 25,
-     "short": "Chance Snow Showers then Partly Cloudy",
-     "wind": "5 to 10 mph NNW",
-     "pop": 46,
-     "start": "2026-12-26T18:00:00-06:00",
+     "short": "Clear",
+     "wind": "5 mph NW",
+     "pop": 0,
+     "start": "2026-12-27T03:00:00-06:00",
      "end": "2026-12-27T06:00:00-06:00",
      "day": false
     },
     {
      "name": "Sunday",
-     "temp": 43,
+     "temp": 46,
      "short": "Sunny",
      "wind": "0 to 5 mph WSW",
-     "pop": 1,
+     "pop": 0,
      "start": "2026-12-27T06:00:00-06:00",
      "end": "2026-12-27T18:00:00-06:00",
      "day": true
@@ -5382,18 +5355,18 @@
      "name": "Sunday Night",
      "temp": 31,
      "short": "Mostly Cloudy",
-     "wind": "5 mph SSE",
-     "pop": 4,
+     "wind": "5 mph S",
+     "pop": 1,
      "start": "2026-12-27T18:00:00-06:00",
      "end": "2026-12-28T06:00:00-06:00",
      "day": false
     },
     {
      "name": "Monday",
-     "temp": 42,
-     "short": "Mostly Cloudy then Slight Chance Rain And Snow",
-     "wind": "5 mph SW",
-     "pop": 22,
+     "temp": 44,
+     "short": "Mostly Sunny",
+     "wind": "0 to 5 mph WSW",
+     "pop": 2,
      "start": "2026-12-28T06:00:00-06:00",
      "end": "2026-12-28T18:00:00-06:00",
      "day": true
@@ -5401,18 +5374,18 @@
     {
      "name": "Monday Night",
      "temp": 25,
-     "short": "Partly Cloudy",
+     "short": "Mostly Clear",
      "wind": "0 mph ",
-     "pop": 1,
+     "pop": 2,
      "start": "2026-12-28T18:00:00-06:00",
      "end": "2026-12-29T06:00:00-06:00",
      "day": false
     },
     {
      "name": "Tuesday",
-     "temp": 43,
+     "temp": 44,
      "short": "Sunny",
-     "wind": "0 to 5 mph S",
+     "wind": "0 to 5 mph SE",
      "pop": 0,
      "start": "2026-12-29T06:00:00-06:00",
      "end": "2026-12-29T18:00:00-06:00",
@@ -5420,9 +5393,9 @@
     },
     {
      "name": "Tuesday Night",
-     "temp": 31,
+     "temp": 30,
      "short": "Partly Cloudy",
-     "wind": "5 to 10 mph SSE",
+     "wind": "5 mph SE",
      "pop": 0,
      "start": "2026-12-29T18:00:00-06:00",
      "end": "2026-12-30T06:00:00-06:00",
@@ -5430,17 +5403,17 @@
     },
     {
      "name": "Wednesday",
-     "temp": 48,
+     "temp": 47,
      "short": "Mostly Sunny",
-     "wind": "5 to 10 mph S",
-     "pop": 0,
+     "wind": "5 to 10 mph SSE",
+     "pop": 1,
      "start": "2026-12-30T06:00:00-06:00",
      "end": "2026-12-30T18:00:00-06:00",
      "day": true
     },
     {
      "name": "Wednesday Night",
-     "temp": 31,
+     "temp": 30,
      "short": "Mostly Clear",
      "wind": "0 to 5 mph S",
      "pop": 0,
@@ -5450,9 +5423,9 @@
     },
     {
      "name": "Thursday",
-     "temp": 49,
-     "short": "Mostly Sunny",
-     "wind": "0 to 5 mph SSE",
+     "temp": 50,
+     "short": "Sunny",
+     "wind": "0 to 5 mph S",
      "pop": 0,
      "start": "2026-12-31T06:00:00-06:00",
      "end": "2026-12-31T18:00:00-06:00",
@@ -5460,62 +5433,72 @@
     },
     {
      "name": "Thursday Night",
-     "temp": 36,
-     "short": "Mostly Cloudy",
-     "wind": "5 mph SE",
-     "pop": 1,
+     "temp": 34,
+     "short": "Partly Cloudy",
+     "wind": "5 mph ESE",
+     "pop": 0,
      "start": "2026-12-31T18:00:00-06:00",
      "end": "2027-01-01T06:00:00-06:00",
      "day": false
     },
     {
      "name": "New Year's Day",
-     "temp": 53,
-     "short": "Mostly Sunny",
+     "temp": 54,
+     "short": "Partly Sunny",
      "wind": "5 to 10 mph SE",
-     "pop": 2,
+     "pop": 0,
      "start": "2027-01-01T06:00:00-06:00",
      "end": "2027-01-01T18:00:00-06:00",
      "day": true
     },
     {
      "name": "Friday Night",
-     "temp": 43,
-     "short": "Mostly Cloudy",
-     "wind": "10 mph ESE",
-     "pop": 6,
+     "temp": 42,
+     "short": "Partly Cloudy",
+     "wind": "10 mph SE",
+     "pop": 5,
      "start": "2027-01-01T18:00:00-06:00",
      "end": "2027-01-02T06:00:00-06:00",
      "day": false
+    },
+    {
+     "name": "Saturday",
+     "temp": 58,
+     "short": "Partly Sunny then Slight Chance Light Rain",
+     "wind": "10 to 20 mph SE",
+     "pop": 23,
+     "start": "2027-01-02T06:00:00-06:00",
+     "end": "2027-01-02T18:00:00-06:00",
+     "day": true
     }
    ]
   },
   "obs": {
-   "time": "2026-12-26T20:53:00+00:00",
-   "text": "",
-   "temp": 45,
-   "dew": 32,
+   "time": "2026-12-27T08:53:00+00:00",
+   "text": "Clear",
+   "temp": 31,
+   "dew": 28,
    "wind": 8,
    "gust": null,
-   "dir": 360
+   "dir": 310
   }
  },
- "afd_time": "2026-12-26T20:30:00+00:00",
+ "afd_time": "2026-12-27T09:09:00+00:00",
  "kc_daily_extra": {
   "GFS MOS (MAV)": {
    "2026-12-27": {
-    "hi": 49.0,
-    "lo": 26.0,
+    "hi": 48.0,
     "pop": 1.0,
     "qcat": 0
    },
    "2026-12-28": {
-    "hi": 46.0,
-    "lo": 28.0,
-    "pop": 11.0,
+    "hi": 48.0,
+    "lo": 29.0,
+    "pop": 3.0,
     "qcat": 0
    },
    "2026-12-29": {
+    "hi": 48.0,
     "lo": 28.0,
     "pop": 2.0,
     "qcat": 0
@@ -5523,162 +5506,169 @@
   },
   "GFS MOS ext (MEX)": {
    "2026-12-27": {
-    "hi": 49.0,
-    "lo": 26.0,
-    "pop": 2.0,
+    "hi": 48.0,
+    "pop": 1.0,
     "qcat": 0
    },
    "2026-12-28": {
-    "hi": 46.0,
+    "hi": 48.0,
     "lo": 29.0,
-    "pop": 15.0,
+    "pop": 3.0,
     "qcat": 0
    },
    "2026-12-29": {
-    "hi": 46.0,
+    "hi": 48.0,
     "lo": 28.0,
     "pop": 2.0,
     "qcat": 0
    },
    "2026-12-30": {
     "hi": 53.0,
-    "lo": 31.0,
-    "pop": 7.0,
+    "lo": 32.0,
+    "pop": 9.0,
     "qcat": 0
    },
    "2026-12-31": {
-    "hi": 56.0,
+    "hi": 55.0,
     "lo": 33.0,
-    "pop": 8.0,
+    "pop": 4.0,
     "qcat": 0
    },
    "2027-01-01": {
-    "hi": 58.0,
-    "lo": 38.0,
-    "pop": 14.0,
+    "hi": 54.0,
+    "lo": 34.0,
+    "pop": 10.0,
     "qcat": 0
    },
    "2027-01-02": {
-    "hi": 59.0,
-    "lo": 41.0,
-    "pop": 43.0,
+    "hi": 53.0,
+    "lo": 37.0,
+    "pop": 33.0,
     "qcat": null
    },
    "2027-01-03": {
-    "lo": 47.0
+    "hi": 50.0,
+    "lo": 36.0,
+    "pop": 41.0,
+    "qcat": null
    }
   },
   "LAMP": {
    "2026-12-27": {
     "hi": 46.0,
-    "lo": 30.0,
+    "pop": 11.0,
+    "qcat": null
+   },
+   "2026-12-28": {
+    "lo": 32.0,
     "pop": 12.0,
     "qcat": null
    }
   },
   "NBM station (NBS)": {
    "2026-12-27": {
-    "hi": 44.0,
-    "lo": 26.0,
+    "hi": 45.0,
     "pop": 0.0,
     "qpf": 0.0
    },
    "2026-12-28": {
-    "hi": 43.0,
-    "lo": 31.0,
-    "pop": 19.0,
+    "hi": 45.0,
+    "lo": 30.0,
+    "pop": 7.0,
     "qpf": 0.0
    },
    "2026-12-29": {
-    "lo": 26.0,
+    "hi": 45.0,
+    "lo": 25.0,
     "pop": 0.0,
     "qpf": 0.0
    }
   },
   "NBM station ext (NBE)": {
    "2026-12-27": {
-    "hi": 47.0,
-    "lo": 27.0,
+    "hi": 45.0,
     "pop": 0.0,
     "qpf": 0.0
    },
    "2026-12-28": {
-    "hi": 47.0,
-    "lo": 30.0,
-    "pop": 10.0,
+    "hi": 44.0,
+    "lo": 31.0,
+    "pop": 5.0,
     "qpf": 0.0
    },
    "2026-12-29": {
-    "hi": 47.0,
+    "hi": 46.0,
     "lo": 26.0,
     "pop": 0.0,
     "qpf": 0.0
    },
    "2026-12-30": {
-    "hi": 52.0,
-    "lo": 30.0,
+    "hi": 50.0,
+    "lo": 32.0,
     "pop": 0.0,
     "qpf": 0.0
    },
    "2026-12-31": {
-    "hi": 53.0,
-    "lo": 33.0,
-    "pop": 2.0,
+    "hi": 51.0,
+    "lo": 32.0,
+    "pop": 0.0,
     "qpf": 0.0
    },
    "2027-01-01": {
-    "hi": 57.0,
-    "lo": 38.0,
-    "pop": 10.0,
+    "hi": 55.0,
+    "lo": 37.0,
+    "pop": 4.0,
     "qpf": 0.0
    },
    "2027-01-02": {
-    "hi": 59.0,
-    "lo": 44.0,
-    "pop": 42.0,
-    "qpf": 0.19
+    "hi": 58.0,
+    "lo": 45.0,
+    "pop": 51.0,
+    "qpf": 0.22
    },
    "2027-01-03": {
-    "hi": 56.0,
-    "lo": 46.0,
-    "pop": 59.0,
-    "qpf": 0.2
+    "hi": 55.0,
+    "lo": 47.0,
+    "pop": 67.0,
+    "qpf": 0.24
    },
    "2027-01-04": {
-    "hi": 50.0,
-    "lo": 38.0,
-    "pop": 29.0,
-    "qpf": 0.01
+    "hi": 48.0,
+    "lo": 40.0,
+    "pop": 36.0,
+    "qpf": 0.02
    },
    "2027-01-05": {
-    "hi": 49.0,
-    "lo": 33.0,
-    "pop": 5.0,
-    "qpf": 0.0
+    "hi": 47.0,
+    "lo": 35.0,
+    "pop": 7.0,
+    "qpf": 0.01
    },
    "2027-01-06": {
-    "lo": 32.0
+    "hi": 46.0,
+    "lo": 33.0,
+    "pop": 9.0,
+    "qpf": 0.0
    }
   },
   "NWS forecast": {
    "2026-12-26": {
-    "hi": 46,
-    "precip": 0.01,
-    "pop": 45,
+    "precip": 0.02,
+    "pop": 49,
     "snow": 0.0
    },
    "2026-12-27": {
-    "hi": 45,
+    "hi": 46,
     "lo": 26,
     "precip": 0.0,
-    "pop": 4,
+    "pop": 2,
     "snow": 0.0
    },
    "2026-12-28": {
-    "hi": 44,
+    "hi": 46,
     "lo": 32,
     "precip": 0.0,
-    "pop": 19,
+    "pop": 1,
     "snow": 0.0
    },
    "2026-12-29": {
@@ -5689,10 +5679,10 @@
     "snow": 0.0
    },
    "2026-12-30": {
-    "hi": 51,
-    "lo": 33,
+    "hi": 50,
+    "lo": 32,
     "precip": 0.0,
-    "pop": 0,
+    "pop": 1,
     "snow": 0.0
    },
    "2026-12-31": {
@@ -5703,177 +5693,184 @@
     "snow": 0.0
    },
    "2027-01-01": {
-    "hi": 56,
-    "lo": 39,
+    "hi": 55,
+    "lo": 36,
     "precip": 0.0,
     "pop": 2,
     "snow": 0.0
    },
    "2027-01-02": {
     "hi": 59,
-    "lo": 46,
-    "precip": 0.05,
-    "pop": 53,
+    "lo": 44,
+    "precip": 0.09,
+    "pop": 40,
     "snow": 0.0
    },
    "2027-01-03": {
-    "lo": 49
+    "hi": 56,
+    "lo": 48,
+    "precip": 0.39,
+    "pop": 71,
+    "snow": 0.0
+   },
+   "2027-01-04": {
+    "lo": 42
    }
   },
   "HRRR (bias-corrected)": {
    "2026-12-27": {
+    "lead": 0,
+    "complete": true,
+    "hi": 45.2,
+    "hi_corr": 0.0,
+    "hi_n": 26
+   },
+   "2026-12-28": {
     "lead": 1,
     "complete": true,
-    "hi": 47.5,
-    "hi_corr": 1.6,
-    "hi_n": 30,
-    "lo": 29.6,
+    "hi": 46.1,
+    "hi_corr": 1.7,
+    "hi_n": 29,
+    "lo": 30.8,
     "lo_corr": -1.8,
-    "lo_n": 30
+    "lo_n": 29
    }
   },
   "RRFS (bias-corrected)": {
    "2026-12-27": {
-    "lead": 1,
+    "lead": 0,
     "complete": true,
-    "hi": 47.4,
-    "hi_corr": 1.6,
-    "hi_n": 30,
-    "lo": 28.0,
-    "lo_corr": -3.4,
-    "lo_n": 30
+    "hi": 47.3,
+    "hi_corr": 1.9,
+    "hi_n": 29
    },
    "2026-12-28": {
+    "lead": 1,
+    "complete": true,
+    "hi": 45.5,
+    "hi_corr": 1.7,
+    "hi_n": 29,
+    "lo": 30.1,
+    "lo_corr": -3.4,
+    "lo_n": 29
+   },
+   "2026-12-29": {
     "lead": 2,
     "complete": true,
-    "hi": 47.0,
+    "hi": 47.8,
     "hi_corr": 2.3,
-    "hi_n": 30,
-    "lo": 29.3,
+    "hi_n": 29,
+    "lo": 24.7,
     "lo_corr": -4.1,
-    "lo_n": 30
+    "lo_n": 29
    }
   }
  },
  "mos_runs": {
-  "GFS MOS (MAV)": "2026-12-26 18 UTC",
-  "GFS MOS ext (MEX)": "2026-12-26 12 UTC",
-  "LAMP": "2026-12-26 22 UTC",
-  "NBM station (NBS)": "2026-12-26 18 UTC",
-  "NBM station ext (NBE)": "2026-12-26 12 UTC"
+  "GFS MOS (MAV)": "2026-12-27 00 UTC",
+  "GFS MOS ext (MEX)": "2026-12-27 00 UTC",
+  "LAMP": "2026-12-27 09 UTC",
+  "NBM station (NBS)": "2026-12-27 06 UTC",
+  "NBM station ext (NBE)": "2026-12-27 00 UTC"
  },
  "mosmix": {
   "station": "72446",
-  "run": "2026122621",
+  "run": "2026122703",
   "stale": false,
   "daily": {
-   "2026-12-26": {
-    "hi": 38.3,
-    "lo": 34.2,
-    "hi_run": "2026122621",
-    "lo_run": "2026122603",
-    "hi_partial": true,
-    "lo_partial": false
-   },
    "2026-12-27": {
-    "hi": 46.2,
+    "hi": 46.6,
     "lo": 27.3,
-    "hi_run": "2026122621",
-    "lo_run": "2026122621",
+    "hi_run": "2026122703",
+    "lo_run": "2026122703",
     "hi_partial": false,
     "lo_partial": false
    },
    "2026-12-28": {
-    "hi": 42.4,
-    "lo": 34.7,
-    "hi_run": "2026122621",
-    "lo_run": "2026122621",
+    "hi": 41.7,
+    "lo": 34.3,
+    "hi_run": "2026122703",
+    "lo_run": "2026122703",
     "hi_partial": false,
     "lo_partial": false
    },
    "2026-12-29": {
-    "hi": 43.3,
-    "lo": 28.0,
-    "hi_run": "2026122621",
-    "lo_run": "2026122621",
+    "hi": 44.4,
+    "lo": 27.7,
+    "hi_run": "2026122703",
+    "lo_run": "2026122703",
     "hi_partial": false,
     "lo_partial": false
    },
    "2026-12-30": {
-    "hi": 48.0,
-    "lo": 32.9,
-    "hi_run": "2026122621",
-    "lo_run": "2026122621",
+    "hi": 45.9,
+    "lo": 31.3,
+    "hi_run": "2026122703",
+    "lo_run": "2026122703",
     "hi_partial": false,
     "lo_partial": false
    },
    "2026-12-31": {
-    "hi": 46.9,
-    "lo": 34.3,
-    "hi_run": "2026122621",
-    "lo_run": "2026122621",
+    "hi": 47.7,
+    "lo": 32.7,
+    "hi_run": "2026122703",
+    "lo_run": "2026122703",
     "hi_partial": false,
     "lo_partial": false
    },
    "2027-01-01": {
-    "hi": 47.7,
-    "lo": 33.8,
-    "hi_run": "2026122621",
-    "lo_run": "2026122621",
+    "hi": 50.2,
+    "lo": 36.1,
+    "hi_run": "2026122703",
+    "lo_run": "2026122703",
     "hi_partial": false,
     "lo_partial": false
    },
    "2027-01-02": {
-    "hi": 52.9,
-    "lo": 40.6,
-    "hi_run": "2026122621",
-    "lo_run": "2026122621",
+    "hi": 53.4,
+    "lo": 42.8,
+    "hi_run": "2026122703",
+    "lo_run": "2026122703",
     "hi_partial": false,
     "lo_partial": false
    },
    "2027-01-03": {
-    "hi": 50.5,
-    "lo": 45.0,
-    "hi_run": "2026122621",
-    "lo_run": "2026122621",
+    "hi": 51.1,
+    "lo": 45.3,
+    "hi_run": "2026122703",
+    "lo_run": "2026122703",
     "hi_partial": false,
     "lo_partial": false
    },
    "2027-01-04": {
     "hi": 43.9,
-    "lo": 37.6,
-    "hi_run": "2026122621",
-    "lo_run": "2026122621",
+    "lo": 37.9,
+    "hi_run": "2026122703",
+    "lo_run": "2026122703",
     "hi_partial": false,
     "lo_partial": false
    },
    "2027-01-05": {
-    "hi": 39.7,
+    "hi": 39.6,
     "lo": 32.9,
-    "hi_run": "2026122621",
-    "lo_run": "2026122621",
+    "hi_run": "2026122703",
+    "lo_run": "2026122703",
     "hi_partial": false,
     "lo_partial": false
+   },
+   "2027-01-06": {
+    "lo": 31.3,
+    "lo_run": "2026122703",
+    "lo_partial": true
    }
   }
  },
  "spacexai": {
   "label": "SpaceXAI",
   "issued": "2026-12-26T16:26-06:00",
-  "age_h": 0.5,
+  "age_h": 11.5,
   "stale": false,
   "days": {
-   "2026-12-26": {
-    "hi": 45,
-    "lo": 31,
-    "lo_raw": 31,
-    "lo_adj": null,
-    "lo_n": null,
-    "lo_how": null,
-    "pop": 43,
-    "cond": "Drizzle",
-    "lead": 0
-   },
    "2026-12-27": {
     "hi": 46,
     "lo": 27.2,
@@ -6014,7 +6011,6 @@
   "super_blend": {
    "in_blend": {
     "hi": [
-     "2026-12-27",
      "2026-12-28",
      "2026-12-29",
      "2026-12-30",
@@ -6023,7 +6019,6 @@
      "2027-01-02"
     ],
     "lo": [
-     "2026-12-27",
      "2026-12-28",
      "2026-12-29",
      "2026-12-30",
@@ -6032,7 +6027,6 @@
      "2027-01-02"
     ],
     "pop": [
-     "2026-12-27",
      "2026-12-28",
      "2026-12-29",
      "2026-12-30",
@@ -6043,70 +6037,53 @@
    },
    "weight_share": {
     "hi": {
-     "2026-12-27": 0.1411,
-     "2026-12-28": 0.1708,
-     "2026-12-29": 0.1976,
-     "2026-12-30": 0.289,
-     "2026-12-31": 0.2471,
-     "2027-01-01": 0.1611,
-     "2027-01-02": 0.2427
+     "2026-12-28": 0.1637,
+     "2026-12-29": 0.1823,
+     "2026-12-30": 0.2262,
+     "2026-12-31": 0.3013,
+     "2027-01-01": 0.2562,
+     "2027-01-02": 0.2028
     },
     "lo": {
-     "2026-12-27": 0.1635,
-     "2026-12-28": 0.1449,
-     "2026-12-29": 0.1212,
-     "2026-12-30": 0.2357,
-     "2026-12-31": 0.2316,
-     "2027-01-01": 0.4351,
-     "2027-01-02": 0.2652
+     "2026-12-28": 0.0963,
+     "2026-12-29": 0.1325,
+     "2026-12-30": 0.0901,
+     "2026-12-31": 0.2183,
+     "2027-01-01": 0.2032,
+     "2027-01-02": 0.4287
     },
     "pop": {
-     "2026-12-27": 0.3333,
      "2026-12-28": 0.3333,
      "2026-12-29": 0.3333,
      "2026-12-30": 0.3333,
      "2026-12-31": 0.3333,
      "2027-01-01": 0.3333,
-     "2027-01-02": 0.5
+     "2027-01-02": 0.3333
     }
    },
    "effect_without_vs_with": {
-    "2026-12-26": {
-     "hi": [
-      44.02,
-      44.02
-     ],
-     "lo": [
-      33.05,
-      33.05
-     ],
-     "pop": [
-      70,
-      70
-     ]
-    },
     "2026-12-27": {
      "hi": [
-      46.23,
-      46.3
+      46.71,
+      46.71
      ],
      "lo": [
-      27.21,
-      27.21
+      26.86,
+      26.86
      ],
      "pop": [
-      0,
-      0
+      20,
+      20
      ]
     },
     "2026-12-28": {
      "hi": [
-      44.7,
-      44.47
+      42.96,
+      42.93
      ],
      "lo": [
-      34.45,
-      34.45
+      33.08,
+      33.08
      ],
      "pop": [
       30,
@@ -6115,12 +6092,12 @@
     },
     "2026-12-29": {
      "hi": [
-      44.8,
-      44.63
+      44.85,
+      44.6
      ],
      "lo": [
-      27.78,
-      27.78
+      25.43,
+      25.43
      ],
      "pop": [
       0,
@@ -6129,12 +6106,12 @@
     },
     "2026-12-30": {
      "hi": [
-      50.6,
-      50.84
+      48.66,
+      49.19
      ],
      "lo": [
-      34.18,
-      34.18
+      31.71,
+      31.71
      ],
      "pop": [
       0,
@@ -6143,12 +6120,12 @@
     },
     "2026-12-31": {
      "hi": [
-      50.98,
-      51.75
+      51.19,
+      52.2
      ],
      "lo": [
-      33.23,
-      33.23
+      32.96,
+      32.96
      ],
      "pop": [
       0,
@@ -6157,30 +6134,44 @@
     },
     "2027-01-01": {
      "hi": [
-      49.74,
-      50.26
+      52.13,
+      51.9
      ],
      "lo": [
-      37.95,
-      37.95
+      32.41,
+      32.41
      ],
      "pop": [
-      10,
-      10
+      0,
+      0
      ]
     },
     "2027-01-02": {
      "hi": [
-      55.54,
-      56.33
+      55.06,
+      56.03
      ],
      "lo": [
-      40.18,
-      40.18
+      44.49,
+      44.49
      ],
      "pop": [
-      80,
-      60
+      40,
+      40
+     ]
+    },
+    "2027-01-03": {
+     "hi": [
+      56.13,
+      56.13
+     ],
+     "lo": [
+      48.64,
+      48.64
+     ],
+     "pop": [
+      100,
+      100
      ]
     }
    }
@@ -6195,14 +6186,14 @@
     "hi": {
      "0": {
       "corr": 0.0,
-      "n": 27,
-      "from": "2026-11-26",
+      "n": 26,
+      "from": "2026-11-27",
       "to": "2026-12-25"
      },
      "1": {
-      "corr": 1.6,
-      "n": 30,
-      "from": "2026-11-26",
+      "corr": 1.7,
+      "n": 29,
+      "from": "2026-11-27",
       "to": "2026-12-25"
      },
      "2": {
@@ -6221,8 +6212,8 @@
     "lo": {
      "1": {
       "corr": -1.8,
-      "n": 30,
-      "from": "2026-11-26",
+      "n": 29,
+      "from": "2026-11-27",
       "to": "2026-12-25"
      },
      "2": {
@@ -6242,21 +6233,21 @@
    "RRFS": {
     "hi": {
      "0": {
-      "corr": 1.8,
-      "n": 30,
-      "from": "2026-11-26",
+      "corr": 1.9,
+      "n": 29,
+      "from": "2026-11-27",
       "to": "2026-12-25"
      },
      "1": {
-      "corr": 1.6,
-      "n": 30,
-      "from": "2026-11-26",
+      "corr": 1.7,
+      "n": 29,
+      "from": "2026-11-27",
       "to": "2026-12-25"
      },
      "2": {
       "corr": 2.3,
-      "n": 30,
-      "from": "2026-11-26",
+      "n": 29,
+      "from": "2026-11-27",
       "to": "2026-12-25"
      },
      "3": {
@@ -6269,14 +6260,14 @@
     "lo": {
      "1": {
       "corr": -3.4,
-      "n": 30,
-      "from": "2026-11-26",
+      "n": 29,
+      "from": "2026-11-27",
       "to": "2026-12-25"
      },
      "2": {
       "corr": -4.1,
-      "n": 30,
-      "from": "2026-11-26",
+      "n": 29,
+      "from": "2026-11-27",
       "to": "2026-12-25"
      },
      "3": {
@@ -6294,55 +6285,55 @@
   "low_definition": "Morning low = lowest temperature midnight\u20139 AM (the drive-to-work low). Official KMCI daily lows are midnight\u2013midnight.",
   "days": {
    "2026-12-27": {
-    "n": 12,
-    "am": 28.9,
-    "late": 34.4,
+    "n": 11,
+    "am": 30.0,
+    "late": 35.2,
     "late_h": 23,
-    "win_hi": 45.0,
-    "off_hi": 40.0,
+    "win_hi": 45.4,
+    "off_hi": 39.2,
     "off_h": 11,
     "late_low": false,
     "off_high": false
    },
    "2026-12-28": {
-    "n": 9,
-    "am": 33.7,
-    "late": 34.0,
+    "n": 11,
+    "am": 33.5,
+    "late": 32.3,
     "late_h": 23,
-    "win_hi": 43.5,
-    "off_hi": 40.2,
+    "win_hi": 43.8,
+    "off_hi": 39.7,
     "off_h": 11,
     "late_low": false,
     "off_high": false
    },
    "2026-12-29": {
     "n": 9,
-    "am": 28.1,
-    "late": 34.3,
+    "am": 26.7,
+    "late": 33.7,
     "late_h": 23,
-    "win_hi": 44.2,
-    "off_hi": 39.6,
+    "win_hi": 45.0,
+    "off_hi": 38.5,
     "off_h": 11,
     "late_low": false,
     "off_high": false
    },
    "2026-12-30": {
     "n": 7,
-    "am": 32.3,
-    "late": 38.3,
-    "late_h": 23,
-    "win_hi": 49.0,
-    "off_hi": 44.2,
+    "am": 31.4,
+    "late": 38.7,
+    "late_h": 10,
+    "win_hi": 48.5,
+    "off_hi": 42.0,
     "off_h": 11,
     "late_low": false,
     "off_high": false
    },
    "2026-12-31": {
     "n": 7,
-    "am": 35.1,
-    "late": 38.1,
+    "am": 32.9,
+    "late": 37.8,
     "late_h": 10,
-    "win_hi": 49.8,
+    "win_hi": 50.1,
     "off_hi": 44.4,
     "off_h": 19,
     "late_low": false,
@@ -6350,25 +6341,40 @@
    },
    "2027-01-01": {
     "n": 7,
-    "am": 39.3,
-    "late": 44.2,
+    "am": 37.6,
+    "late": 43.0,
     "late_h": 10,
-    "win_hi": 54.1,
-    "off_hi": 48.1,
+    "win_hi": 52.0,
+    "off_hi": 47.0,
     "off_h": 19,
     "late_low": false,
     "off_high": false
    },
    "2027-01-02": {
-    "n": 6,
-    "am": 45.5,
-    "late": 49.2,
+    "n": 7,
+    "am": 44.2,
+    "late": 48.3,
     "late_h": 10,
-    "win_hi": 55.1,
-    "off_hi": 53.5,
+    "win_hi": 58.0,
+    "off_hi": 55.0,
     "off_h": 19,
     "late_low": false,
     "off_high": false
+   },
+   "2027-01-03": {
+    "n": 6,
+    "am": 52.7,
+    "late": 46.8,
+    "late_h": 23,
+    "win_hi": 54.6,
+    "off_hi": 53.7,
+    "off_h": 5,
+    "late_low": true,
+    "off_high": false,
+    "late_val": 43,
+    "drop": 5.9,
+    "late_txt": "LATE LOW ~43\u00b0 by 11 PM & still falling",
+    "late_sub": "colder than the 49\u00b0 morning low by ~6\u00b0"
    }
   }
  }
